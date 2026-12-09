@@ -1,21 +1,23 @@
 {
-  "lastUpdated": "2026-12-09T07:47:34.342231+00:00",
-  "totalCount": 399,
+  "lastUpdated": "2026-12-09T23:30:42.495462+00:00",
+  "totalCount": 398,
   "stats": {
     "totalRaw": 450,
-    "excluded": 26,
-    "afterDedup": 399
+    "excluded": 27,
+    "afterDedup": 398
   },
   "sources": [
     "ANTARA News",
     "AutoPro",
     "Automotive Logistics",
     "Automotive World",
+    "Baolangson.vn",
     "Best Selling Cars Blog",
+    "Báo Công Luận",
+    "Báo Dân Việt",
     "Báo Dân trí",
     "Báo Gia Lai điện tử",
     "Báo Hà Tĩnh",
-    "Báo Thế giới và Việt Nam",
     "Báo Tuổi Trẻ",
     "Báo VietNamNet",
     "Báo và Phát thanh, Truyền hình Lạng Sơn",
@@ -39,9 +41,7 @@
     "Plataforma Media",
     "SOHA",
     "TNGlobal",
-    "Techz.vn",
     "Thanh Nien",
-    "Thanh Niên",
     "Theinvestor",
     "Thuonghieucongluan.com.vn",
     "Thể Thao 247",
@@ -51,12 +51,10 @@
     "Tuoi Tre",
     "Tuoi Tre News | The News Gateway to Vietnam",
     "VIR",
-    "VTC News",
     "Vietnam Economic Times",
     "Vietnam+ (VietnamPlus)",
     "Vietnam.vn",
     "VietnamNet",
-    "VnEconomy",
     "VnExpress",
     "Whatcar.vn",
     "Xedoisong.vn",
@@ -72,6 +70,406 @@
     "商船三井"
   ],
   "articles": [
+    {
+      "id": "vietnamnet_6bca2669c3",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Chiêu lừa tinh vi khi mua bán ô tô cũ: Xem xe thật, gặp chủ thật vẫn mất tiền",
+      "url": "https://vietnamnet.vn/chieu-lua-tinh-vi-khi-mua-ban-o-to-cu-nguoi-mua-can-canh-giac-2583465.html",
+      "publishedAt": "Thu, 10 Dec 2026 06:17:00 +0700",
+      "summary": "Mua ô tô cũ qua mạng, người mua cần cảnh giác nguy cơ mất tiền cọc dù đã xem xe và gặp trực tiếp chủ sở hữu.",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/chieu-lua-tinh-vi-khi-mua-ban-o-to-cu-xem-xe-that-gap-chu-that-van-mat-tien-3193.png?width=0&amp;s=uqkIQwQOv-y3gzoPISt5gw",
+      "vehicleType": "four_wheel",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_c21280f647",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Gần 30 robotaxi 'bao vây' một ngôi nhà trong đêm",
+      "url": "https://vnexpress.net/gan-30-robotaxi-bao-vay-mot-ngoi-nha-trong-dem-5153994.html",
+      "publishedAt": "Thu, 10 Dec 2026 05:00:00 +0700",
+      "summary": "Hàng chục xe tự lái Waymo đổ dồn về trước một ngôi nhà tại bang Florida suốt 5 tiếng, khiến chủ nhà không thể lái xe đi làm.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/Waymo1-1796780884-6593-1796780966.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TZ2rKdxyAgrCBVOUyMCL8w",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "dan_tri_dc43674bf3",
+      "source": "Dan Tri",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Các quốc gia kiểm soát ngành \"check-test\" ô tô cũ như thế nào?",
+      "url": "https://dantri.com.vn/o-to-xe-may/cac-quoc-gia-kiem-soat-nganh-check-test-o-to-cu-nhu-the-nao-20261209160430835.htm",
+      "publishedAt": "Wed, 09 Dec 2026 21:21:20 +0700",
+      "summary": "(Dân trí) - Nhiều quốc gia đã thiết lập hàng rào pháp lý nhằm hạn chế tình trạng các đơn vị kiểm định xe cũ thông đồng với đại lý bán xe để gian dối khách hàng.",
+      "thumbnail": "https://cdnphoto.dantri.com.vn/lwCbnHLQyE5_cl6DsW8s0u6jR3s=/2026/12/09/763119629280802294249296544695501052520783959n-1796808627280.jpg",
+      "vehicleType": "two_wheel",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "vietnamnet_825795a7cb",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Jaecoo 6 EV bị rụng bánh giữa đường, hãng xe Trung Quốc tiết lộ nguyên nhân",
+      "url": "https://vietnamnet.vn/jaecoo-6-ev-bi-rung-banh-giua-duong-hang-tiet-lo-nguyen-nhan-2583449.html",
+      "publishedAt": "Wed, 09 Dec 2026 19:41:08 +0700",
+      "summary": "Sau khi hình ảnh một chiếc Jaecoo 6 EV bị rụng bánh sau bên trái khi đang lưu thông tại Hong Kong lan truyền trên mạng xã hội, đại diện hãng xe Trung Quốc đã lên tiếng cho biết sự cố là do bu lông bán",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/jaecoo-6-ev-bi-rung-banh-giua-duong-hang-xe-trung-quoc-tiet-lo-nguyen-nhan-3306.webp?width=0&amp;s=P_0rt-A1W0aw5XX_2urDJA",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": [
+        "EV"
+      ]
+    },
+    {
+      "id": "vietnamnet_25b0527c95",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Toyota Fortuner đời cũ biến hình thành xe tương lai dù hãng chưa ra thế hệ mới",
+      "url": "https://vietnamnet.vn/toyota-fortuner-doi-cu-bien-hinh-thanh-xe-tuong-lai-2583423.html",
+      "publishedAt": "Wed, 09 Dec 2026 18:15:00 +0700",
+      "summary": "ẤN ĐỘ - Một xưởng độ xe ở Mumbai đã biến chiếc Toyota Fortuner thế hệ thứ hai thành mẫu SUV có ngoại hình của tương lai. Đáng chú ý, phần đầu xe được thay thế bằng loạt chi tiết lấy trực tiếp từ mẫu b",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/toyota-fortuner-doi-cu-bien-hinh-thanh-xe-tuong-lai-du-hang-chua-ra-the-he-moi-2499.webp?width=0&amp;s=fXX--Jcd2s71kk5fL8T7QA",
+      "vehicleType": "four_wheel",
+      "makers": [
+        "Toyota"
+      ],
+      "categories": []
+    },
+    {
+      "id": "dan_tri_ca23c207ba",
+      "source": "Dan Tri",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Ô tô điện VinFast thu hút người dùng nhờ giá ưu đãi, sạc miễn phí",
+      "url": "https://dantri.com.vn/o-to-xe-may/o-to-dien-vinfast-thu-hut-nguoi-dung-nho-gia-uu-dai-sac-mien-phi-20261209172758758.htm",
+      "publishedAt": "Wed, 09 Dec 2026 18:13:38 +0700",
+      "summary": "(Dân trí) - Quyền lợi miễn phí sạc, ít hạng mục bảo dưỡng và ưu đãi mua xe cuối năm đang tạo thêm lý do để người dùng chuyển sang ô tô điện VinFast.",
+      "thumbnail": "https://cdnphoto.dantri.com.vn/0jXvpXoyidUe5_tDAVXWuq0VWzI=/2026/12/09/a1-1-1796811989281.jpg",
+      "vehicleType": "two_wheel",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_17a743725f",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Điểm nhấn không gian trưng bày Vietmap tại VnMS 2026",
+      "url": "https://vnexpress.net/diem-nhan-khong-gian-trung-bay-vietmap-tai-vnms-2026-5154343.html",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 +0700",
+      "summary": "Vietmap mang đến Vietnam Mobility Show 2026 không gian trải nghiệm các giải pháp dẫn đường, hỗ trợ lái, ghi hình hành trình và nâng cấp tiện nghi cho người dùng ôtô.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/1-1796810920-5604-1796810993.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ALom7fZChibKqyLjx1U6Kg",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "google_news_7f80983ae1",
+      "source": "Tin tức 24h",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mua SUV đô thị, sau 3 năm xe nào giữ giá tốt hơn: Toyota, Honda, Mitsubishi hay Hyundai?",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQczliNjBVLVFkenhQVS1HUnN5aXljczVfaVl3OWlCSERRNm9KZ3Fkb2JNTHl0N0cwZWdaWjNWMkU5RUxjaV95VHB3WW1fTWU0aU1Dd0VNZFBvQ0d2b0Y3WE4zN29ZNkJQZ051YUVxT1NMQWgtazF0aUxhSGx3aEJ2Q1JxNHE0cDFfNjV2Z0hzZmthN2ZiZXZwNkVyVTEzb1J5NGJaQkd0U0d3ZFhRV3JZSEFUSkp6NXE0RFlyQ2o2Y08tWnc4dmhldQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 11:00:00 GMT",
+      "summary": "Mua SUV đô thị, sau 3 năm xe nào giữ giá tốt hơn: Toyota, Honda, Mitsubishi hay Hyundai? Tin tức 24h",
+      "thumbnail": "",
+      "vehicleType": "four_wheel",
+      "makers": [
+        "Mitsubishi",
+        "Toyota",
+        "Honda",
+        "Hyundai"
+      ],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_58540043df",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Chủ xe VF 7 nói gì dịch vụ hậu mãi của VinFast?",
+      "url": "https://vnexpress.net/chu-xe-vf-7-noi-gi-dich-vu-hau-mai-cua-vinfast-5154326.html",
+      "publishedAt": "Wed, 09 Dec 2026 17:30:00 +0700",
+      "summary": "Quy trình bảo dưỡng minh bạch, mạng lưới gần 450 xưởng dịch vụ cùng chính sách cứu hộ 24/7 giúp người dùng VinFast VF 7 chủ động hơn trong quá trình sử dụng xe.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/2-1796808261-2075-1796808314.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_y87YliNkiqJOSzbjhQi4Q",
+      "vehicleType": "unknown",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": [
+        "Policy"
+      ]
+    },
+    {
+      "id": "vietnamnet_b999e7b33d",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Loạt ưu đãi mua xe MG tháng 12/2026: Thêm lựa chọn cho hành trình năm mới",
+      "url": "https://vietnamnet.vn/loat-uu-dai-mua-xe-mg-thang-12-2026-them-lua-chon-cho-hanh-trinh-nam-moi-2583521.html",
+      "publishedAt": "Wed, 09 Dec 2026 16:55:57 +0700",
+      "summary": "Bước sang năm mới, mỗi người chọn cho mình một nhịp di chuyển riêng. Từ 01/12/2026 đến 31/12/2026, MG Việt Nam giới thiệu ba mẫu xe MG Urban, All New ZS và MG GT cho hành trình đầu năm, đi kèm chính s",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/2026-them-lua-chon-cho-hanh-trinh-nam-moi-2707.png?width=0&amp;s=yCvM75OMnWoiQ1FFUoKfMQ",
+      "vehicleType": "unknown",
+      "makers": [
+        "MG"
+      ],
+      "categories": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "vietnamnet_ec3bd4d2ed",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "VinFast VF 8 thế hệ mới: Dễ điều khiển, tiện quản lý từ xa",
+      "url": "https://vietnamnet.vn/vinfast-vf-8-the-he-moi-de-dieu-khien-tien-quan-ly-tu-xa-2583386.html",
+      "publishedAt": "Wed, 09 Dec 2026 16:50:24 +0700",
+      "summary": "Với VinFast VF 8 thế hệ mới, người cầm lái có thể sử dụng giọng nói để điều khiển nhiều tiện nghi mà không cần chạm vào màn hình. Khả năng kết nối với ứng dụng VinFast cũng mang tới cách theo dõi và q",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/vinfast-vf-8-the-he-moi-de-dieu-khien-tien-quan-ly-tu-xa-995.jpg?width=0&amp;s=yKG_4DwZfQRgJpgIwv-PHg",
+      "vehicleType": "unknown",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_261576199e",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Yếu tố hút khách gia đình trẻ của VinFast VF 5",
+      "url": "https://vnexpress.net/yeu-to-hut-khach-gia-dinh-tre-cua-vinfast-vf-5-5154280.html",
+      "publishedAt": "Wed, 09 Dec 2026 16:30:00 +0700",
+      "summary": "Khoản ưu đãi gần 55 triệu đồng dịp cuối năm giúp kế hoạch mua VinFast VF 5 vừa sức hơn với những gia đình có ngân sách khoảng 500 triệu đồng.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/2-1796804761-4091-1796804841.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ScwxqUZQ4yrDnrwhpWsjcw",
+      "vehicleType": "unknown",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_5d7dfb7eaa",
+      "source": "Thể Thao 247",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander và Mazda CX-5 thế hệ mới sắp đổ bộ Việt Nam, lịch ra mắt chỉ cách nhau một ngày",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUczSlJwSWFDVzM4b29COE9OUlU3ZG1KaEthT2tud3FnVnBxVVh3TG5vY2tnSVhQdF8xd0NDV2xzSEJmSnZ3dmpYT0UyMUNkSmY3SExsVFdvNVgzSDRpR0V3WmotbW5kRXJPSC1Na1FLVHU1eHJva1lsMGw2UGd4Uml3QkxIOWhWS1g0aEJGLWdsUVFxeDE3TDVsMFdDM2tQRDFFWEZ3bGthRjgwWkdoR3RuSmFmajktMEtZMEVBWHVjUEk1VVpiMGNNUy0tQ2ZkQTIzUTRiRENlTm8?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 09:28:50 GMT",
+      "summary": "Mitsubishi Outlander và Mazda CX-5 thế hệ mới sắp đổ bộ Việt Nam, lịch ra mắt chỉ cách nhau một ngày Thể Thao 247",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi",
+        "Mazda"
+      ],
+      "categories": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "vietnamnet_408d4094ec",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Destination Rally 2026: Hành trình xe cổ xuyên ba nước Đông Dương vì cộng đồng",
+      "url": "https://vietnamnet.vn/destination-rally-2026-hanh-trinh-xe-co-xuyen-ba-nuoc-dong-duong-2583398.html",
+      "publishedAt": "Wed, 09 Dec 2026 16:14:51 +0700",
+      "summary": "Sau 24 ngày vượt hơn 5.000 km qua Campuchia, Lào và Việt Nam, đoàn xe cổ quốc tế Destination Rally 2026 khép lại hành trình xuyên Đông Dương, lan tỏa tình bằng hữu và tinh thần nhân ái.",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/destination-rally-2026-hanh-trinh-xe-co-xuyen-ba-nuoc-dong-duong-vi-cong-dong-2487.jpg?width=0&amp;s=D29VJVVi5FDK37KXvYM2Kw",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "vietnamnet_6f8f48025d",
+      "source": "VietnamNet",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Xe buýt chuyển làn, tạt đầu ô tô con như chỗ không người trên phố Hà Nội",
+      "url": "https://vietnamnet.vn/xe-buyt-chuyen-lan-tat-dau-o-to-con-nhu-cho-khong-nguoi-tren-pho-2583394.html",
+      "publishedAt": "Wed, 09 Dec 2026 16:13:07 +0700",
+      "summary": "Một chiếc xe buýt bất ngờ chuyển làn liên tiếp từ bên phải sang hẳn làn bên trái, cắt ngang đầu ô tô đang lưu thông trên phố Xã Đàn (Hà Nội) mà không thấy bật tín hiệu báo trước. Tình huống khiến tài ",
+      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/xe-buyt-chuyen-lan-tat-dau-o-to-con-nhu-cho-khong-nguoi-tren-pho-ha-noi-2475.gif?width=0&amp;s=RWEa5dYenrlfw0995yxCFA",
+      "vehicleType": "four_wheel",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "dan_tri_c889ced3b9",
+      "source": "Dan Tri",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "SUV cỡ C cạnh tranh nảy lửa tháng cuối năm, nhiều xe được gia tăng ưu đãi",
+      "url": "https://dantri.com.vn/o-to-xe-may/suv-co-c-canh-tranh-nay-lua-thang-cuoi-nam-nhieu-xe-duoc-gia-tang-uu-dai-20261209144604500.htm",
+      "publishedAt": "Wed, 09 Dec 2026 15:54:08 +0700",
+      "summary": "(Dân trí) - Một số mẫu SUV cỡ C được khách Việt quan tâm như Ford Territory hay Mitsubishi Destinator đều được nhà phân phối gia tăng ưu đãi trong tháng 12, với mức giảm lên tới cả trăm triệu đồng.",
+      "thumbnail": "https://cdnphoto.dantri.com.vn/FOxs1uHoAFHMaLgzp23DXokEQdA=/2026/12/09/suv-co-c-soi-dong-thang-cuoi-nam-nhieu-xe-duoc-gia-tang-uu-dai-anh1-1796801246051.jpg",
+      "vehicleType": "two_wheel",
+      "makers": [
+        "Mitsubishi",
+        "Ford"
+      ],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_7bcdd96b3c",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "GAC S7 - SUV PHEV cỡ D giá 1,858 tỷ đồng",
+      "url": "https://vnexpress.net/gac-s7-suv-phev-co-d-gia-1-858-ty-dong-5154043.html",
+      "publishedAt": "Wed, 09 Dec 2026 15:40:32 +0700",
+      "summary": "S7 nhập Trung Quốc, cấu hình hybrid sạc ngoài, cạnh tranh các đối thủ như BYD Sealion 8, Lynk & Co 08.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/gacs7vnexpress1786677666803717-9873-7667-1796802193.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=ssAA5j-1bonj3_dnnEm90g",
+      "vehicleType": "four_wheel",
+      "makers": [
+        "BYD"
+      ],
+      "categories": [
+        "EV",
+        "HEV"
+      ]
+    },
+    {
+      "id": "vnexpress_1224e9976e",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Dấu ấn hệ sinh thái di chuyển của TMT Group tại VnMS 2026",
+      "url": "https://vnexpress.net/dau-an-he-sinh-thai-di-chuyen-cua-tmt-group-tai-vnms-2026-5154268.html",
+      "publishedAt": "Wed, 09 Dec 2026 15:30:00 +0700",
+      "summary": "Xe máy điện, ôtô điện, xe van chở hàng, trạm sạc và mạng lưới dịch vụ là những điểm nhấn của TMT Group tại triển lãm Vietnam Mobility Show 2026.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/3-1796804096-8032-1796804229.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=i_WOPYCqJX5wETc8q5qIAA",
+      "vehicleType": "two_wheel",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_ebda715170",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Tiện ích công nghệ trên VinFast VF 8 thế hệ mới",
+      "url": "https://vnexpress.net/tien-ich-cong-nghe-tren-vinfast-vf-8-the-he-moi-5154189.html",
+      "publishedAt": "Wed, 09 Dec 2026 15:30:00 +0700",
+      "summary": "Trợ lý ảo tiếng Việt, quản lý xe từ xa, khả năng cập nhật phần mềm không dây trên VF 8 thế hệ mới hứa hẹn mang đến sự thuận tiện trong quá trình sử dụng.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/1-1796801121-2494-1796801162.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3UvaTpKc7KFinZYWP7-WQA",
+      "vehicleType": "unknown",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": []
+    },
+    {
+      "id": "dan_tri_9ca7cdfcfb",
+      "source": "Dan Tri",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Hyundai Santa Fe 2027 chính thức lộ diện, thêm bản XRT đậm chất off-road",
+      "url": "https://dantri.com.vn/o-to-xe-may/hyundai-santa-fe-2027-chinh-thuc-lo-dien-them-ban-xrt-dam-chat-off-road-20261209134731369.htm",
+      "publishedAt": "Wed, 09 Dec 2026 15:22:15 +0700",
+      "summary": "(Dân trí) - Ngày 9/12, Hyundai đã chính thức công bố hình ảnh Santa Fe 2027 với nhiều thay đổi về thiết kế, đồng thời bổ sung phiên bản XRT mang phong cách off-road.",
+      "thumbnail": "https://cdnphoto.dantri.com.vn/tvtH0H_f4FXsiSinQicBYugSYhY=/2026/12/09/santa-fe-2027-5-edited-1796792889597.jpg",
+      "vehicleType": "two_wheel",
+      "makers": [
+        "Hyundai"
+      ],
+      "categories": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "vnexpress_8a23d3536f",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "'Nhân viên thu phí đỗ xe được quyền giảm giá?'",
+      "url": "https://vnexpress.net/nhan-vien-thu-phi-do-xe-duoc-quyen-giam-gia-5153982.html",
+      "publishedAt": "Wed, 09 Dec 2026 14:56:21 +0700",
+      "summary": "Đỗ xe hơn hai tiếng mất 150.000 đồng, nhưng nhân viên có quyền giảm 30.000 đồng và nhận tiền qua tài khoản cá nhân.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/img34822-1796801429-3957-1796802743.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lYY_zP_MC1puu-BLEBvqAA",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "thanh_nien_2efd5b51ae",
+      "source": "Thanh Nien",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "10 h&atilde;ng &ocirc; t&ocirc; điện lớn nhất thế giới, xe n&agrave;o dẫn đầu doanh số",
+      "url": "https://thanhnien.vn/10-hang-o-to-dien-lon-nhat-the-gioi-xe-nao-dan-dau-doanh-so-185261209122702494.htm",
+      "publishedAt": "Wed, 09 Dec 26 14:53:00 +0700",
+      "summary": "Không chỉ chiếm 8 trong 10 vị trí dẫn đầu thị trường ô tô điện thế giới trong quý 3/2026, các hãng xe Trung Quốc còn đẩy mạnh mở rộng hoạt động kinh doanh tại nhiều quốc gia, trong đó có Việt Nam.",
+      "thumbnail": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/oto-trung-quoc-1-1786055255057771659403-17967938613922000096261-0-0-1390-2224-crop-17967938742522101965330.jpeg",
+      "vehicleType": "four_wheel",
+      "makers": [],
+      "categories": [
+        "Sales"
+      ]
+    },
+    {
+      "id": "vnexpress_c7ba441e36",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Suzuki hút khách với nhiều hoạt động tại Vietnam Mobility Show 2026",
+      "url": "https://vnexpress.net/suzuki-hut-khach-voi-nhieu-hoat-dong-tai-vietnam-mobility-show-2026-5154194.html",
+      "publishedAt": "Wed, 09 Dec 2026 14:30:00 +0700",
+      "summary": "Hàng nghìn lượt khách tham quan và hàng trăm lượt lái thử được ghi nhận tại khu vực của Suzuki trong hai ngày diễn ra triển lãm Vietnam Mobility Show 2026.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/3-1796801340-2291-1796801428.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2JPlxdPIJ0MlCSTzT0kclQ",
+      "vehicleType": "unknown",
+      "makers": [
+        "Suzuki"
+      ],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_6cbbd25635",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Đổi sang ôtô điện, gia đình tiết kiệm chi phí thế nào?",
+      "url": "https://vnexpress.net/doi-sang-oto-dien-gia-dinh-tiet-kiem-chi-phi-the-nao-5154188.html",
+      "publishedAt": "Wed, 09 Dec 2026 14:30:00 +0700",
+      "summary": "Tiết kiệm chi phí năng lượng, giảm các hạng mục bảo dưỡng cùng ưu đãi khi mua xe là lợi thế của ôtô điện VinFast cho gia đình.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/2-1796800885-4749-1796801020.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=TUOZuVSj621xdN0pIUuo1g",
+      "vehicleType": "unknown",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_09e4e1e280",
+      "source": "Vietnam.vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Will the 2027 Mitsubishi Pajero Sport, priced from 877 million VND, be available for sale in Vietnam?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnNnR2JYTGpQSllVWlM2aWRnNTNkbFJ2dnpsc3dpalV4NUhkWUxlR2RJSF95OEN6Mmdyd0h1YXRVd2lJYXFGR3hfczFEV3lEUWJPOFVtS3g3R3VPZ0l6WTNJTUIwM2hlYTlvUUZ1R2thV3B1S0U4Ulg3YkhRTVYzZzBfc1ZxeElnTXVjcW4tNzdDQ0FwUlM1ZVplbw?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 07:16:24 GMT",
+      "summary": "Will the 2027 Mitsubishi Pajero Sport, priced from 877 million VND, be available for sale in Vietnam? Vietnam.vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
     {
       "id": "vietnamnet_b5467f91df",
       "source": "VietnamNet",
@@ -181,7 +579,7 @@
       "url": "https://vnexpress.net/hyundai-santa-fe-2027-bo-thiet-ke-gay-tranh-cai-5154059.html",
       "publishedAt": "Wed, 09 Dec 2026 11:37:40 +0700",
       "summary": "Mẫu xe gầm cao phân khúc D thiết kế mới từ trong ra ngoài, thêm bản off-road, tùy chọn hệ truyền động EREV, Hybrid, ICE.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/952283380170253700812054834345-8986-8421-1796800722.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LcOVt89d_zpiosjYrKiesA",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/953284383216391882089415735912-8111-8015-1796801103.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eb69HXilDvKnl7_Nf5RtCw",
       "vehicleType": "unknown",
       "makers": [
         "Hyundai"
@@ -222,22 +620,6 @@
       "categories": [
         "EV"
       ]
-    },
-    {
-      "id": "vietnamnet_ec3bd4d2ed",
-      "source": "VietnamNet",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "VinFast VF 8 thế hệ mới: Dễ điều khiển, tiện quản lý từ xa",
-      "url": "https://vietnamnet.vn/vinfast-vf-8-the-he-moi-de-dieu-khien-tien-quan-ly-tu-xa-2583386.html",
-      "publishedAt": "Wed, 09 Dec 2026 11:10:00 +0700",
-      "summary": "Với VinFast VF 8 thế hệ mới, người cầm lái có thể sử dụng giọng nói để điều khiển nhiều tiện nghi mà không cần chạm vào màn hình. Khả năng kết nối với ứng dụng VinFast cũng mang tới cách theo dõi và q",
-      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/vinfast-vf-8-the-he-moi-de-dieu-khien-tien-quan-ly-tu-xa-995.jpg?width=0&amp;s=yKG_4DwZfQRgJpgIwv-PHg",
-      "vehicleType": "unknown",
-      "makers": [
-        "VinFast"
-      ],
-      "categories": []
     },
     {
       "id": "thanh_nien_4a4801e58e",
@@ -287,25 +669,6 @@
       "vehicleType": "four_wheel",
       "makers": [],
       "categories": []
-    },
-    {
-      "id": "google_news_5d7dfb7eaa",
-      "source": "Thể Thao 247",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander và Mazda CX-5 thế hệ mới sắp đổ bộ Việt Nam, lịch ra mắt chỉ cách nhau một ngày",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUczSlJwSWFDVzM4b29COE9OUlU3ZG1KaEthT2tud3FnVnBxVVh3TG5vY2tnSVhQdF8xd0NDV2xzSEJmSnZ3dmpYT0UyMUNkSmY3SExsVFdvNVgzSDRpR0V3WmotbW5kRXJPSC1Na1FLVHU1eHJva1lsMGw2UGd4Uml3QkxIOWhWS1g0aEJGLWdsUVFxeDE3TDVsMFdDM2tQRDFFWEZ3bGthRjgwWkdoR3RuSmFmajktMEtZMEVBWHVjUEk1VVpiMGNNUy0tQ2ZkQTIzUTRiRENlTm8?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 03:28:50 GMT",
-      "summary": "Mitsubishi Outlander và Mazda CX-5 thế hệ mới sắp đổ bộ Việt Nam, lịch ra mắt chỉ cách nhau một ngày Thể Thao 247",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi",
-        "Mazda"
-      ],
-      "categories": [
-        "Launch"
-      ]
     },
     {
       "id": "google_news_2e107712ca",
@@ -448,6 +811,39 @@
         "HEV",
         "Launch"
       ]
+    },
+    {
+      "id": "google_news_c49ce4f5d3",
+      "source": "Tinxe.vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander thế hệ mới quay trở lại Việt Nam trong tuần này, giá dự kiến hơn Destinator",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcjcyZWQ4Sm1YcXlYYmlJWmc2SGlYQkh4NDlDYmZFUjVVZ2syM08xTEx2MzFXUzR2NENBdmFTMENZMVdCaDFTcGZ6dXhYR3NDUEFXeXRKT0FnbUtXdG5uUE1nQ3NQVWJEbl9CcFJjenVlb1Z3V25YOVNVYXl0cmxDUWFFNXVoOG03MVc5Y1gtWmFvSFBJcnQtempfVzBjT3gzaTA3RVYtV0NLbTdrTjhmZmRvb3JDdGNtYU5WRmNMRVNYaGVtWnVuMU5WanlFT2dMQzVZd1h3?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 23:48:00 GMT",
+      "summary": "Mitsubishi Outlander thế hệ mới quay trở lại Việt Nam trong tuần này, giá dự kiến hơn Destinator Tinxe.vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_9edb25c205",
+      "source": "Báo Dân Việt",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Nguyên nhân Mitsubishi Xforce ưu đãi “sập sàn”, rẻ hơn Honda City",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkZVSk4wSHk1TTZGQmRwT2hMV0JUZTRiMG91V1g1TGhLZ291TGZGam5oRm02SjVibklob3l3b0MtaWVjSU92WDZjTlNMc1lXNThzbUxlWFRzc2NEX01kR3JIV2hJMUtRVUFyMVJIdUJVUHhacDR6X2xsYW03RG16czRZVGRSSXl0NjJsVWZZTWhpcHpYaXE4WEdOYw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 23:11:00 GMT",
+      "summary": "Nguyên nhân Mitsubishi Xforce ưu đãi “sập sàn”, rẻ hơn Honda City Báo Dân Việt",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi",
+        "Honda"
+      ],
+      "categories": []
     },
     {
       "id": "vnexpress_1e1dbf69a8",
@@ -675,6 +1071,22 @@
       ]
     },
     {
+      "id": "google_news_dcf83662e7",
+      "source": "Vietnam.vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Hai đối thủ đồng hương Nhật Bản chốt lịch ra mắt khách Việt chỉ cách nhau 1 ngày",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDNQRFpWNnBCS1JqNElCY29NczluY1JBMWtnVHFBUEZCeGI4R0FJS0ozcVlISzFDcGNucDlwQ2lJdXFVLU5Zb2VRZ20yUXlJU3RSay11cDQ2bU0yaGI0aFlfd05aOHlndkQ0alBTWFFiZkFvSmhBQTZZc3BfSWwtZDdFal85LVFjTS1DbnNKWDNPWlhZcjQ3eXFwaEw3SjV4RTRMSkctT0ZPZw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 09:30:28 GMT",
+      "summary": "Hai đối thủ đồng hương Nhật Bản chốt lịch ra mắt khách Việt chỉ cách nhau 1 ngày Vietnam.vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": [
+        "Launch"
+      ]
+    },
+    {
       "id": "vnexpress_7157eb4da6",
       "source": "VnExpress",
       "sourceCategory": "general",
@@ -721,22 +1133,6 @@
         "Mitsubishi",
         "Mazda"
       ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
-      "id": "google_news_56e94d08af",
-      "source": "Báo VietNamNet",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Hai đối thủ đồng hương Nhật Bản chốt lịch ra mắt khách Việt chỉ cách nhau 1 ngày",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVoxbDZULWdUOTFSdVU5TVJGTDMzRVJtS0NMZlI1YnhQWmp3WlphSm9wVVZkWGdyME1uTHFWbUdYQjFKTXhxOEJHX2Yzbjh6MW5PSi12by1JSWVoNTRUb2FUX1VXVGtFWTZZSWxNSlhkMk92YXF0emxST2FEdEcwSVk4OEI5ajBpdE1TSy1jVTQ1WE44RWd5VVhLUmcyTzJhMkE?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 08:13:00 GMT",
-      "summary": "Hai đối thủ đồng hương Nhật Bản chốt lịch ra mắt khách Việt chỉ cách nhau 1 ngày Báo VietNamNet",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [],
       "categories": [
         "Launch"
       ]
@@ -1242,22 +1638,6 @@
       "categories": []
     },
     {
-      "id": "google_news_0319de6bb6",
-      "source": "Techz.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Loạt xe Mitsubishi giảm giá tháng 12: Destinator ưu đãi 115 triệu, Xpander và Xforce khuyến mãi ‘khủng’",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYTlnZHY0NThNMC1pSHBkQ25JOC1zNjR0Uldkd2IxWXV5NnFOT1BLTGZoblg4LTdSVzRJR0dLV1R5LWs0aDRSRU5sUElsbVJvSG1GczA0enVDWHduUXdEU0d2bWJacjlua3F4MkRkdkxGUS1HWUc5cHdoek1NOG16MFVNTmczZGJCM1Z0UXdZRzBUaGttdl9DRFRMelp1ZzZPNF9WLWI5N2o2cDdsUEdRU08tUVVlanYxM3otNzFvOV9JVUtIa19uNGMzaWdpdGN3Ni1rUHFrQU1DamZMdjMw?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 12:20:27 GMT",
-      "summary": "Loạt xe Mitsubishi giảm giá tháng 12: Destinator ưu đãi 115 triệu, Xpander và Xforce khuyến mãi ‘khủng’ Techz.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "vietnamnet_50bb719de5",
       "source": "VietnamNet",
       "sourceCategory": "general",
@@ -1556,22 +1936,6 @@
       "categories": []
     },
     {
-      "id": "google_news_a5e9c4cd47",
-      "source": "autopro.com.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mua Mitsubishi Jolie chưa tới 100 triệu, mang đi xuyên Việt 36 ngày",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNakpScDBWZV9KZUs4ZTVHRE9IMkwyMUVzYkJDbTAwZFczbnMyTUQxelBDekk3OTZwMVVPTkZzMUxXSGxaMU1nRmRrQ2cxOUNlTENraUU0SG5VZUV3bUxkT1N1Y2plWkRFWXZkVG52MC05LVFMOXdnQlQxb0lNcFFfYVF4cDNieks0SG1oMjAwRk9CVVV0eDV5djNFMXdWXzAyVWFTY2lrUVIzUFg1U2s3R2hLTklNNVBfWTBjVTJfSWVydUllT3lJcTZkODBUbFJ4SHlKdnhSdkZqbVV2SG82aVpTZmUxZ2hqbFVPWGppQl81a2pSWG5N?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 04:30:00 GMT",
-      "summary": "Mua Mitsubishi Jolie chưa tới 100 triệu, mang đi xuyên Việt 36 ngày autopro.com.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "thanh_nien_8bc7fc28fe",
       "source": "Thanh Nien",
       "sourceCategory": "general",
@@ -1781,40 +2145,6 @@
       "vehicleType": "unknown",
       "makers": [],
       "categories": []
-    },
-    {
-      "id": "google_news_c87950060a",
-      "source": "Techz.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Điểm tin ô tô 6/12: Mitsubishi Pajero Sport 2027 trình làng, cập nhật giá Peugeot tháng 12 này",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSkJpS1FrZmxGUlZieGlQX1htM01NdW9TNXdHX1ktQjVQVUNKemFNbDc0bXJpMk8xakZic1V4VkFZWUZxMUIxSHRwY3JKQVdNVDFSSGE2NUl4dTF1MW94VEdESlRQMkJaR2h5eE1tV1hpWDFVMUhSSzNubDRhbUtiZ3N4QUtXaWF2bXZvdGdBc19JalplYnhNOFZIM0VlVW4xMVJEYkZCcFB5cXRjdnB0bGpWU2dQUF9rMmZ0UGxJaXJod3Vvb055X21XclRsMzlibXIxUUVR?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 16:33:28 GMT",
-      "summary": "Điểm tin ô tô 6/12: Mitsubishi Pajero Sport 2027 trình làng, cập nhật giá Peugeot tháng 12 này Techz.vn",
-      "thumbnail": "",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
-      "id": "google_news_23dc28e6da",
-      "source": "Techz.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Pajero Sport 2027 nâng cấp: ‘Ngập’ công nghệ, có màn hình lớn, ‘đấu’ Everest và Fortuner",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdllweVhsZVZkYmZuM3ZBNElDQkxURUhIWHJuQko4MGpsZmhGb2sySFlDR0Y2N1Q1TFBpWUU1Z2dkcmVBV3cyVm5Lei1WMUJZejlzNTBxU2ROUEpQN2lORFhObG54Z2dWMGktZ09iZUtvMF9ORTZVWGs1aTFxa1NnMHlFT1ZkalpfT083RFJ5LU9BeTlFSzNxaXY1cm5SakpIZEpjTUhKSWs4MXN3YmNIQVJ4NTd5dHg1eU45SjVwdWRWamZYOGgxUzU2bUNuLU8ybE9xTFBR?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 16:16:19 GMT",
-      "summary": "Mitsubishi Pajero Sport 2027 nâng cấp: ‘Ngập’ công nghệ, có màn hình lớn, ‘đấu’ Everest và Fortuner Techz.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "EV"
-      ]
     },
     {
       "id": "vietnamnet_807240f7c6",
@@ -2029,25 +2359,6 @@
       "categories": []
     },
     {
-      "id": "vnexpress_7978c8348a",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "BYD mang nhiều hoạt động trải nghiệm đến VnMS 2026",
-      "url": "https://vnexpress.net/byd-mang-nhieu-hoat-dong-trai-nghiem-den-vnms-2026-5152519.html",
-      "publishedAt": "Sun, 06 Dec 2026 13:30:00 +0700",
-      "summary": "Khu trưng bày BYD tại Vietnam Mobility Show 2026 thu hút khách tham quan tìm hiểu xe điện và hybrid, lái thử 8 mẫu xe, tham gia nhiều hoạt động tương tác, ngày 5-6/12.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/1-1796538412.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8xrctutyqw9PRzu3lotqxw",
-      "vehicleType": "unknown",
-      "makers": [
-        "BYD"
-      ],
-      "categories": [
-        "EV",
-        "HEV"
-      ]
-    },
-    {
       "id": "thanh_nien_3a1fc2ae3b",
       "source": "Thanh Nien",
       "sourceCategory": "general",
@@ -2076,68 +2387,6 @@
       "summary": "Tiếp nối hai giải thưởng tại Car Choice Awards 2026 vào tháng 10, Jaecoo J5 tiếp tục được vinh danh tại hạng mục “Ôtô của năm 2026” phân khúc xe gầm cao cỡ B thuộc Car Awards 2026, khẳng định sức hút ",
       "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/6/jaecoo-j5-gianh-giai-oto-cua-nam-2026-phan-khuc-suv-co-b-1030.jpg?width=0&amp;s=_gRDyXL6aRUDBNC1FuISKg",
       "vehicleType": "four_wheel",
-      "makers": [],
-      "categories": []
-    },
-    {
-      "id": "vnexpress_0b5e391aba",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Các gia đình trải nghiệm hoạt động ở Vietnam Mobility Show 2026",
-      "url": "https://vnexpress.net/cac-gia-dinh-trai-nghiem-hoat-dong-o-vietnam-mobility-show-2026-5152949.html",
-      "publishedAt": "Sun, 06 Dec 2026 13:12:52 +0700",
-      "summary": "Hàng chục nghìn người tiếp tục đổ về Vietnam Mobility Show 2026 trong ngày cuối tuần, tham gia giải chạy và các hoạt động tại các khu trưng bày xe.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/screenshot20261206at131145vnex-1235-7630-1796537548.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rp9RP2EOA8yW631firDgXw",
-      "vehicleType": "unknown",
-      "makers": [],
-      "categories": []
-    },
-    {
-      "id": "vnexpress_307369dc89",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Người Hà Nội tò mò khả năng vận hành của xe điện Dat Bike",
-      "url": "https://vnexpress.net/nguoi-ha-noi-to-mo-kha-nang-van-hanh-cua-xe-dien-dat-bike-5152953.html",
-      "publishedAt": "Sun, 06 Dec 2026 13:00:00 +0700",
-      "summary": "Nhiều người lái thử bất ngờ khả năng chứa đồ trong cốp của Dat Bike Era, khả năng vận hành nhẹ nhàng, trong khi Quantum S1 cho trải nghiệm tăng tốc thể thao.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/set-1796537675-1398-1796537743.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TA0bvEoHpi2dbsQ7nWNNQg",
-      "vehicleType": "unknown",
-      "makers": [],
-      "categories": [
-        "EV"
-      ]
-    },
-    {
-      "id": "vnexpress_bb1e3bc050",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Hyundai Tucson Hybrid hút khách lái thử tại triển lãm VnMS 2026",
-      "url": "https://vnexpress.net/hyundai-tucson-hybrid-hut-khach-lai-thu-tai-trien-lam-vnms-2026-5151987.html",
-      "publishedAt": "Sun, 06 Dec 2026 13:00:00 +0700",
-      "summary": "Mẫu hybrid cỡ C của Hyundai được vinh danh tại Mobility Awards, thu hút đông đảo người dân trải nghiệm nhờ khả năng vận hành, tiết kiệm nhiên liệu, ngày 5-6/12.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/set-1796534429-4891-1796535125.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-zIvTxY3Ny39hyXfDkAkew",
-      "vehicleType": "unknown",
-      "makers": [
-        "Hyundai"
-      ],
-      "categories": [
-        "HEV"
-      ]
-    },
-    {
-      "id": "vnexpress_f279f55628",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Trẻ nhỏ học cách nhận diện điểm mù ôtô tại triển lãm VnMS 2026",
-      "url": "https://vnexpress.net/tre-nho-hoc-cach-nhan-dien-diem-mu-oto-tai-trien-lam-vnms-2026-5152936.html",
-      "publishedAt": "Sun, 06 Dec 2026 12:00:00 +0700",
-      "summary": "Chương trình hướng dẫn an toàn giao thông dành cho gia đình tại triển lãm thu hút nhiều em nhỏ tham gia, cùng các phụ huynh nhận biết điểm mù trên ôtô, ngày 5-6/12.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/set-1796532360-2389-1796532537.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=06x89rQpYlrYv-tHP9DEAQ",
-      "vehicleType": "unknown",
       "makers": [],
       "categories": []
     },
@@ -2184,20 +2433,6 @@
       "categories": []
     },
     {
-      "id": "vnexpress_a601f1a014",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Khách Việt nói gì khi lái thử ôtô điện rẻ nhất Việt Nam?",
-      "url": "https://vnexpress.net/khach-viet-noi-gi-khi-lai-thu-oto-dien-re-nhat-viet-nam-5152511.html",
-      "publishedAt": "Sun, 06 Dec 2026 11:00:00 +0700",
-      "summary": "TMT Nano S05 gây ấn tượng với kích thước nhỏ gọn, dễ lái,, giá bán dễ tiếp cận, hút khách lái thử tại Vietnam Mobility Show 2026, ngày 5-6/12.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/1212-1796528944-5949-1796529058.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ER-dUIpaRC-ZofjtS4EvWg",
-      "vehicleType": "unknown",
-      "makers": [],
-      "categories": []
-    },
-    {
       "id": "vnexpress_439e10732a",
       "source": "VnExpress",
       "sourceCategory": "general",
@@ -2208,20 +2443,6 @@
       "summary": "Hàng nghìn người tham gia giải chạy Carlympic Family Run tại Trung tâm triển lãm Việt Nam sáng 6/12 trên quãng đường 3 km - một hành trình trải nghiệm cho gia đình.",
       "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/Sequence04ezgifcomresize-17965-7028-1955-1796527762.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=EZifFWCHSNqnM1gXscIzQw&t=image",
       "vehicleType": "unknown",
-      "makers": [],
-      "categories": []
-    },
-    {
-      "id": "vnexpress_6f59bcbd27",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Khu trưng bày Vietmap hút khách trải nghiệm tại triển lãm VnMS 2026",
-      "url": "https://vnexpress.net/khu-trung-bay-vietmap-hut-khach-trai-nghiem-tai-trien-lam-vnms-2026-5152898.html",
-      "publishedAt": "Sun, 06 Dec 2026 10:00:00 +0700",
-      "summary": "Khách tham quan tìm hiểu và trải nghiệm các thiết bị, sản phẩm công nghệ mới nhất của Vietmap tại triển lãm ôtô, xe máy lớn nhất Việt Nam, ngày 5-6/12.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/179652184317877830835711351714-2761-7853-1796525068.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0H5-2v5lshA1HuM_EiqOag",
-      "vehicleType": "two_wheel",
       "makers": [],
       "categories": []
     },
@@ -2270,18 +2491,19 @@
       ]
     },
     {
-      "id": "vnexpress_963134439a",
-      "source": "VnExpress",
-      "sourceCategory": "general",
+      "id": "google_news_a6a9852446",
+      "source": "Báo Dân Việt",
+      "sourceCategory": "googlenews",
       "sourceTag": "RSS",
-      "title": "VinFast Kinet nhận giải cao nhất phân khúc Xe ga trung cấp của năm",
-      "url": "https://vnexpress.net/vinfast-kinet-nhan-giai-cao-nhat-phan-khuc-xe-ga-trung-cap-cua-nam-5150970.html",
-      "publishedAt": "Sun, 06 Dec 2026 09:00:00 +0700",
-      "summary": "Mẫu xe máy điện VinFast được giới chuyên gia đánh giá cao nhất trong đề cử Bike Awards năm đầu tiên, thuộc hệ thống giải thưởng Mobility Awards, tối 5/12.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/1796475298561-g549651225481856-6291-3121-1796522268.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rR3seOsUea443PTau2Yyeg",
-      "vehicleType": "two_wheel",
+      "title": "Vì sao xe 7 chỗ Mitsubishi Destinator tung ưu đãi mạnh, rẻ như KIA Seltos?",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNklac3Nld1JSZjc4SjZxWVoxU1d0Mkl0dFh0NDZkY1JlcEZPeVEwaWhQTy1OcngwODVjZHdSR1JhYXJQcEMxcUpnR1k0bVZ4b2tEa0I1MlI1WlFYVU1teDZEaHVLaHNpVVF5bmRfbk5yTEwwQWJkeUZyWmFjR25DNDFKRG9jRG9UeE9saXhvQVFhWnhMZXVPWUVqNF9QeXdBbXBqM0FxOVY?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 02:05:30 GMT",
+      "summary": "Vì sao xe 7 chỗ Mitsubishi Destinator tung ưu đãi mạnh, rẻ như KIA Seltos? Báo Dân Việt",
+      "thumbnail": "",
+      "vehicleType": "unknown",
       "makers": [
-        "VinFast"
+        "Mitsubishi",
+        "Kia"
       ],
       "categories": []
     },
@@ -2382,20 +2604,6 @@
       ]
     },
     {
-      "id": "vnexpress_d4a93681b6",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "'Aves sẽ phát triển xe máy điện vừa vặn với người Việt'",
-      "url": "https://vnexpress.net/aves-se-phat-trien-xe-may-dien-vua-van-voi-nguoi-viet-5152515.html",
-      "publishedAt": "Sun, 06 Dec 2026 07:00:00 +0700",
-      "summary": "Ông Lê Hoàng Long, đồng sáng lập Aves cho biết hãng đã tính toán kỹ tính công thái học, chiều cao yên, tư thế lái, vận hành, nhằm tạo ra các mẫu xe phù hợp người Việt.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/1-1796484727-9574-1796484800.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Dt2ckG1xAzT9D8IOx2DcGA",
-      "vehicleType": "two_wheel",
-      "makers": [],
-      "categories": []
-    },
-    {
       "id": "vietnamnet_dc7bfc72b8",
       "source": "VietnamNet",
       "sourceCategory": "general",
@@ -2423,20 +2631,6 @@
       "makers": [
         "Mitsubishi"
       ],
-      "categories": []
-    },
-    {
-      "id": "vnexpress_ea3751447e",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Hàng dài người đăng ký trải nghiệm lái xe tại Vietnam Mobility Show 2026",
-      "url": "https://vnexpress.net/hang-dai-nguoi-dang-ky-trai-nghiem-lai-xe-tai-vietnam-mobility-show-2026-5152790.html",
-      "publishedAt": "Sun, 06 Dec 2026 05:00:00 +0700",
-      "summary": "Hàng trăm ôtô, xe máy của nhiều thương hiệu có mặt tại Trung tâm Triển lãm Việt Nam cho khách tham quan trải nghiệm lái thử.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/Sequence0200000000Still001-179-5787-3452-1796468602.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QUesuBkAAh9M2N5C57WRKQ",
-      "vehicleType": "two_wheel",
-      "makers": [],
       "categories": []
     },
     {
@@ -2558,20 +2752,6 @@
       "categories": [
         "Sales"
       ]
-    },
-    {
-      "id": "vnexpress_3983e0f8d0",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Khán giả phấn khích xem drift tại Vietnam Mobility Show",
-      "url": "https://vnexpress.net/khan-gia-phan-khich-xem-drift-tai-vietnam-mobility-show-5152746.html",
-      "publishedAt": "Sat, 05 Dec 2026 16:12:12 +0700",
-      "summary": "Khán giả đổ về chật kín khu vực sân trình diễn để xem các màn đốt lốp, chạy xe tốc độ cao xoay ngang, mang lại cảm giác phấn kích.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/122ezgifcomvideotogifconverter-7424-6354-1796461899.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=JbGJ3Cz8LcjOygpcW1FHsw&t=image",
-      "vehicleType": "unknown",
-      "makers": [],
-      "categories": []
     },
     {
       "id": "vietnamnet_0b2a09be5e",
@@ -2948,39 +3128,6 @@
       ]
     },
     {
-      "id": "vietnamnet_d8900e94e8",
-      "source": "VietnamNet",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Xe Hyundai Santa Fe đang chạy bất ngờ rụng bánh trước trên Đại lộ Thăng Long",
-      "url": "https://vietnamnet.vn/xe-hyundai-santa-fe-dang-chay-bat-ngo-rung-banh-truoc-2581726.html",
-      "publishedAt": "Fri, 04 Dec 2026 12:41:06 +0700",
-      "summary": "Một chiếc Hyundai Santa Fe màu nâu bất ngờ rơi bánh trước bên lái khi đang lưu thông, khiến bánh xe lăn chéo về phía dải phân cách. Tình huống được camera hành trình của ô tô đi phía sau ghi lại.",
-      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/xe-hyundai-santa-fe-dang-chay-bat-ngo-rung-banh-truoc-tren-dai-lo-thang-long-1253.gif?width=0&amp;s=LZKLeQbVS_sgc6zGY6pHnQ",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "Hyundai"
-      ],
-      "categories": []
-    },
-    {
-      "id": "vietnamnet_3855efbc5e",
-      "source": "VietnamNet",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Harley-Davidson cũ lột xác với màu sơn xanh lá đặc trưng của Mercedes-AMG",
-      "url": "https://vietnamnet.vn/harley-davidson-cu-lot-xac-voi-mau-son-xanh-la-cua-mercedes-amg-2581810.html",
-      "publishedAt": "Fri, 04 Dec 2026 12:40:28 +0700",
-      "summary": "Từ một chiếc Harley-Davidson Street Bob cũ đời 2023, xưởng độ Đức Thunderbike đã tạo nên bản Radical Viper với hàng loạt chi tiết thay đổi, nổi bật là lớp sơn xanh lấy cảm hứng từ màu Manufaktur Olive",
-      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/harley-davidson-cu-lot-xac-voi-mau-son-xanh-la-dac-trung-cua-mercedes-amg-1246.jpg?width=0&amp;s=oFMwenZ37kMlnkl5TUb-Qg",
-      "vehicleType": "unknown",
-      "makers": [
-        "MG",
-        "Mercedes"
-      ],
-      "categories": []
-    },
-    {
       "id": "google_news_740e7a90c9",
       "source": "Báo Đấu thầu",
       "sourceCategory": "googlenews",
@@ -3080,55 +3227,6 @@
       "categories": []
     },
     {
-      "id": "google_news_21ee18c34c",
-      "source": "Báo Thế giới và Việt Nam",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Cập nhật bảng giá xe hãng Mitsubishi mới nhất tháng 12/2026",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmNpQUg3eU1UT21LMEh2bzloOFdsMWpVR0s0UXhZREhUTmVaQkZHN3RmZ1dTcTUtRVhUeG5nSjFqZ2J2a01iZkN2QmlUa08tQ25HVVRtZk1aSHVya2J6ZDJsYTJkR1ZLanNKM2pheTNWOFBKejE1WHdNQzV0X2xuQWxzZHZQS2RIY25XSndOTUw2UXpUYzhN?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 03:01:57 GMT",
-      "summary": "Cập nhật bảng giá xe hãng Mitsubishi mới nhất tháng 12/2026 Báo Thế giới và Việt Nam",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
-      "id": "vietnamnet_0d95ad4d56",
-      "source": "VietnamNet",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Toyota Land Cruiser HEV chạy lướt, biển ngũ quý 6 được chào bán 5,55 tỷ đồng",
-      "url": "https://vietnamnet.vn/toyota-land-cruiser-hev-cu-bien-vip-duoc-chao-ban-5-55-ty-dong-2581562.html",
-      "publishedAt": "Fri, 04 Dec 2026 09:00:27 +0700",
-      "summary": "Một chiếc Toyota Land Cruiser 300 HEV sản xuất năm 2026, mang biển số 98A-666.66 đang được chào bán tại TP.HCM với giá 5,55 tỷ đồng. Xe mới lăn bánh khoảng 4.000km, tình trạng gần như mới, nhiều chi t",
-      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/toyota-land-cruiser-hev-chay-luot-bien-ngu-quy-6-duoc-chao-ban-555-ty-dong-398.jpg?width=0&amp;s=qAxgV08s5E3oRhQ0Xy46ww",
-      "vehicleType": "unknown",
-      "makers": [
-        "Toyota"
-      ],
-      "categories": [
-        "EV",
-        "HEV"
-      ]
-    },
-    {
-      "id": "vietnamnet_88bb81a6ea",
-      "source": "VietnamNet",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Ô tô sản xuất trong nước ở mức cao, nhập khẩu ưu tiên xe giá rẻ trong tháng 11",
-      "url": "https://vietnamnet.vn/o-to-san-xuat-trong-nuoc-o-muc-cao-nhap-khau-uu-tien-xe-gia-re-2581477.html",
-      "publishedAt": "Fri, 04 Dec 2026 05:25:00 +0700",
-      "summary": "Sản lượng ô tô sản xuất trong nước tháng 11/2026 ước đạt hơn 50.200 chiếc, đưa tổng số xe xuất xưởng sau 11 tháng lên gần 515.000 chiếc, tăng 21,7% so với cùng kỳ năm ngoái.",
-      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/o-to-san-xuat-trong-nuoc-o-muc-cao-nhap-khau-uu-tien-xe-gia-re-trong-thang-11-3503.jpg?width=0&amp;s=kxv8o1TtQASOuNzWKvakpA",
-      "vehicleType": "four_wheel",
-      "makers": [],
-      "categories": []
-    },
-    {
       "id": "dan_tri_37deae3ceb",
       "source": "Dan Tri",
       "sourceCategory": "general",
@@ -3145,22 +3243,6 @@
       "categories": [
         "Launch"
       ]
-    },
-    {
-      "id": "vietnamnet_6ff1b0b75e",
-      "source": "VietnamNet",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Mua Honda City, BR-V và HR-V tháng 12 được ưu đãi gần 150 triệu đồng",
-      "url": "https://vietnamnet.vn/mua-honda-city-br-v-va-hr-v-thang-12-duoc-uu-dai-gan-150-trieu-dong-2581553.html",
-      "publishedAt": "Thu, 03 Dec 2026 20:10:00 +0700",
-      "summary": "Trong tháng 12/2026, Honda Việt Nam tặng 100% lệ phí trước bạ cho ba mẫu ô tô City, BR-V và HR-V cùng các ưu đãi khác, tổng giá trị khuyến mại lên tới gần 150 triệu đồng/xe.",
-      "thumbnail": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/mua-honda-city-br-v-va-hr-v-thang-12-duoc-uu-dai-gan-150-trieu-dong-2878.jpg?width=0&amp;s=_yJZzQHxpcQxM1AurTmkpQ",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "Honda"
-      ],
-      "categories": []
     },
     {
       "id": "thanh_nien_ee08d2fd6e",
@@ -3285,22 +3367,6 @@
       "categories": []
     },
     {
-      "id": "google_news_d2a299ff67",
-      "source": "Tinxe.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Xpander nhận tổng ưu đãi lên đến 112 triệu đồng trong tháng cuối cùng của năm 2026",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTBFYWhVRDhoaTFCYWdoQk9BWk1Pdzhtd1NiSlJydnl0UV9uOUx4V0l4dUNudUh4b3Y3eDU1eDBBcHg3U2otNmxSNjV0eFdkZEl5NTdCa2xmX2hmQWJtdmV6MkF3R1h1b1JMODdlRkFKbmtTWFBCczc5R1Fua05RVTU4TEJFNTczMDZvSEJXcWVsbEFqRzRrcGkxR0c4a0lodlZPMkhsXzBGTTlmWDZ2TDF3RGtNSy02WGhOYXkyZTdpekNsRTIwV2U5ZEdpaUU2UF9GXzU5WUs2VlAyLUE?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 03:19:00 GMT",
-      "summary": "Mitsubishi Xpander nhận tổng ưu đãi lên đến 112 triệu đồng trong tháng cuối cùng của năm 2026 Tinxe.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "dan_tri_3011321da8",
       "source": "Dan Tri",
       "sourceCategory": "general",
@@ -3416,40 +3482,6 @@
       "categories": []
     },
     {
-      "id": "dan_tri_88e50921b2",
-      "source": "Dan Tri",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Trạm sạc siêu nhanh của BYD xuất hiện tại Việt Nam",
-      "url": "https://dantri.com.vn/o-to-xe-may/tram-sac-sieu-nhanh-cua-byd-xuat-hien-tai-viet-nam-20261201100128031.htm",
-      "publishedAt": "Wed, 02 Dec 2026 16:53:25 +0700",
-      "summary": "(Dân trí) - Trạm sạc siêu nhanh của BYD tại Việt Nam đang trong quá trình hoàn thiện tại TPHCM, dự kiến chính thức đi vào vận hành từ đầu quý II năm 2027.",
-      "thumbnail": "https://cdnphoto.dantri.com.vn/q5BtXLoM1kDm1W_nqhHkPcjNaa0=/2026/12/01/dantri-tram-sac-sieu-nhanh-byd-cropped-1796093715563.jpg",
-      "vehicleType": "two_wheel",
-      "makers": [
-        "BYD"
-      ],
-      "categories": []
-    },
-    {
-      "id": "dan_tri_413223a51b",
-      "source": "Dan Tri",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Ford Bronco tiếp tục “nhá hàng” tại Việt Nam, giống xe vừa ra mắt Thái Lan",
-      "url": "https://dantri.com.vn/o-to-xe-may/ford-bronco-tiep-tuc-nha-hang-tai-viet-nam-giong-xe-vua-ra-mat-thai-lan-20261202114158446.htm",
-      "publishedAt": "Wed, 02 Dec 2026 16:51:46 +0700",
-      "summary": "(Dân trí) - Mẫu Ford Bronco vừa ra mắt tại Thái Lan có kiểu dáng trùng khớp với hồ sơ đăng kỳ tại Việt Nam. Đây là phiên bản được phát triển cho thị trường Trung Quốc, sử dụng nền tảng khung gầm khác ",
-      "thumbnail": "https://cdnphoto.dantri.com.vn/B9RdIlQ8xryTSwX2b3y64jbORNY=/2026/12/02/ford-bronco-tiep-tuc-duoc-dang-ky-tai-viet-nam-giong-xe-tai-thai-lan-anh0-cropped-1796186276810.jpg",
-      "vehicleType": "two_wheel",
-      "makers": [
-        "Ford"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
       "id": "thanh_nien_48bb01bc3c",
       "source": "Thanh Nien",
       "sourceCategory": "general",
@@ -3533,46 +3565,6 @@
       ]
     },
     {
-      "id": "dan_tri_6b09a741a4",
-      "source": "Dan Tri",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Mô tô điện Honda WN7 ra mắt tại Thái Lan, giá quy đổi hơn 500 triệu đồng",
-      "url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
-      "publishedAt": "Wed, 02 Dec 2026 10:39:08 +0700",
-      "summary": "(Dân trí) - Dòng mô tô điện WN7 vừa ra mắt tại Thái Lan có công suất 67 mã lực và phạm vi hoạt động khoảng 150km sau mỗi lần sạc đầy.",
-      "thumbnail": "https://cdnphoto.dantri.com.vn/CZJul3BKWRfPmPpBpkviW2jF8Uw=/2026/12/01/mo-to-ev-honda-wn7-thailand1-1796139119312.jpg",
-      "vehicleType": "two_wheel",
-      "makers": [
-        "Honda"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
-      "id": "dan_tri_a53b52303c",
-      "source": "Dan Tri",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Honda Avancier chốt giá 55.620 USD, có thể về Việt Nam năm sau",
-      "url": "https://dantri.com.vn/o-to-xe-may/honda-avancier-chot-gia-55620-usd-co-the-ve-viet-nam-nam-sau-20261202091544111.htm",
-      "publishedAt": "Wed, 02 Dec 2026 10:27:05 +0700",
-      "summary": "(Dân trí) - Honda Avancier thuộc phân khúc SUV cỡ D, đối đầu với Mitsubishi Pajero mới, Ford Everest, Hyundai Santa Fe hay Toyota Fortuner.",
-      "thumbnail": "https://cdnphoto.dantri.com.vn/OqmqMNcEwTWtAD97xFXNgGLUz4o=/2026/12/02/avc4400-scaled-edited-1796176096253.jpg",
-      "vehicleType": "two_wheel",
-      "makers": [
-        "Mitsubishi",
-        "Toyota",
-        "Honda",
-        "Hyundai",
-        "Ford"
-      ],
-      "categories": [
-        "EV"
-      ]
-    },
-    {
       "id": "thanh_nien_8bfadf5ed1",
       "source": "Thanh Nien",
       "sourceCategory": "general",
@@ -3620,20 +3612,6 @@
       "categories": []
     },
     {
-      "id": "thanh_nien_03b87f1e63",
-      "source": "Thanh Nien",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Bức x&uacute;c &ocirc; t&ocirc; tập l&aacute;i chạy ngang ngược, lấn hẳn sang l&agrave;n ngược chiều để vượt",
-      "url": "https://thanhnien.vn/buc-xuc-o-to-tap-lai-chay-ngang-nguoc-lan-han-sang-lan-nguoc-chieu-de-vuot-185261201105312937.htm",
-      "publishedAt": "Tue, 01 Dec 26 13:23:00 +0700",
-      "summary": "Dù ô tô gắn bảng \"tập lái\" nhưng tài xế lại bất chấp luật giao thông, lái xe chạy lấn sang làn đường ngược chiều để vượt các xe khác gây bức xúc.",
-      "thumbnail": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/buc-xuc-xe-o-to-tap-lai-chay-lan-lan-vuot-au-thanhnien-17960969318981178195226-0-0-1080-1728-crop-17960969365401033725323.jpg",
-      "vehicleType": "four_wheel",
-      "makers": [],
-      "categories": []
-    },
-    {
       "id": "google_news_8c7157226f",
       "source": "Cộng đồng xe Việt Nam",
       "sourceCategory": "googlenews",
@@ -3648,38 +3626,6 @@
         "Mitsubishi"
       ],
       "categories": []
-    },
-    {
-      "id": "thanh_nien_5df82db4d9",
-      "source": "Thanh Nien",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Lắp th&ecirc;m nắp th&ugrave;ng c&oacute; gi&uacute;p xe b&aacute;n tải tiết kiệm nhi&ecirc;n liệu?",
-      "url": "https://thanhnien.vn/lap-them-nap-thung-co-giup-xe-ban-tai-tiet-kiem-nhien-lieu-185261130150401227.htm",
-      "publishedAt": "Tue, 01 Dec 26 09:27:00 +0700",
-      "summary": "Nắp thùng không chỉ bảo vệ hàng hóa khỏi mưa nắng mà còn được cho có thể giúp giúp xe bán tải cải thiện tính khí động học, tiết kiệm nhiên liệu; tuy nhiên, các thử nghiệm cho thấy không phải loại nắp ",
-      "thumbnail": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/tnw-edit-mitsubishi-triton-athletethanhnien-9-16956143918102101011111-0-30-594-980-crop-17960892700881323974871-1796089286611338092580.png",
-      "vehicleType": "four_wheel",
-      "makers": [],
-      "categories": []
-    },
-    {
-      "id": "google_news_850f8b2c3e",
-      "source": "Báo Thế giới và Việt Nam",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander thế hệ mới chốt ngày ra mắt thị trường Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa3dtcEhSd0xUV3ZUN1BCdXJNalpzZ09Eb0JUMGtaUUZwZENEWWhST1dqRmFCa3RUNFJGb3RZQTRxMXU4WHZ0T3plTk1iQ2pIU2JXeEF5ZzdTbmQ5bVZHS0NfM2xvck16THpTWFctRWJfQm8wZmJOb180ZGFreTREY2dQSmh4LUE4cl9uaU5FMlVBYlV0S0xHRlJvbFRiRDN5aXZN?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 06:01:18 GMT",
-      "summary": "Mitsubishi Outlander thế hệ mới chốt ngày ra mắt thị trường Việt Nam Báo Thế giới và Việt Nam",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Launch"
-      ]
     },
     {
       "id": "google_news_b63b16339d",
@@ -3719,24 +3665,6 @@
       ]
     },
     {
-      "id": "google_news_23120e7776",
-      "source": "Báo Dân trí",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander thế hệ mới chốt ngày ra mắt tại Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTZMUUgyck9obzYybktxLVRBZmc5YU9lTjdZSEFHdFJEczRNTTkxTkU4bjZxN2NLSVdrOXFHNFVFZm40RExaQVJnaFdWa3U2X21uX0s2ZW1KVVl1Q21INmpyY1MxZnRjcjBNQnFjNmpJcXJtVVY1czVoeTdPekRQbGt3SW5adGsydEtNTUFEd3h4MndQNkg5RnV2cGhYT1J6Yy1TZWFXZjRMSDdROUI1M1lRSEs4VUZ4?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi Outlander thế hệ mới chốt ngày ra mắt tại Việt Nam Báo Dân trí",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
       "id": "google_news_69474413dd",
       "source": "CafeF",
       "sourceCategory": "googlenews",
@@ -3752,6 +3680,24 @@
       ],
       "categories": [
         "HEV",
+        "Launch"
+      ]
+    },
+    {
+      "id": "google_news_23120e7776",
+      "source": "Báo Dân trí",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander thế hệ mới chốt ngày ra mắt tại Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTZMUUgyck9obzYybktxLVRBZmc5YU9lTjdZSEFHdFJEczRNTTkxTkU4bjZxN2NLSVdrOXFHNFVFZm40RExaQVJnaFdWa3U2X21uX0s2ZW1KVVl1Q21INmpyY1MxZnRjcjBNQnFjNmpJcXJtVVY1czVoeTdPekRQbGt3SW5adGsydEtNTUFEd3h4MndQNkg5RnV2cGhYT1J6Yy1TZWFXZjRMSDdROUI1M1lRSEs4VUZ4?oc=5",
+      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "summary": "Mitsubishi Outlander thế hệ mới chốt ngày ra mắt tại Việt Nam Báo Dân trí",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": [
         "Launch"
       ]
     },
@@ -3774,41 +3720,21 @@
       ]
     },
     {
-      "id": "google_news_a0742a285e",
-      "source": "Thể Thao 247",
+      "id": "google_news_e424e23a52",
+      "source": "Baolangson.vn",
       "sourceCategory": "googlenews",
       "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander 2026 ấn định ngày ra mắt Việt Nam, Honda CR-V sắp có thêm đối thủ đáng gờm",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2E2d0M3YlZIVXlRVFNUX0xONDNzNVhHVUM0dk1RWGxNcE9QYi1xOERjc2lYTHQ5MGVFTk02MWk1anR2QVZHNzlVRl9oM1ExTW8zUzZKUlJ2dEVHMmFDNTJnanNjSzNNQVlyOWNGZVllVF9jUFBiTFNGbmNzNXU4M0JpaFlQSGVSRGlJdlZZak5jVHNsaUtneG0zb002QnhySlRTbmtlZzdrT1JSSk9xcW8wV2Jpc1c0MHJwXzdnSkc2YXJzY1BtV3Y2VUlLajFSNUM3WA?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 02:30:00 GMT",
-      "summary": "Mitsubishi Outlander 2026 ấn định ngày ra mắt Việt Nam, Honda CR-V sắp có thêm đối thủ đáng gờm Thể Thao 247",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi",
-        "Honda"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
-      "id": "google_news_986e6dde29",
-      "source": "CafeAuto.Vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "So sánh Xpander HEV, Veloz Hybrid bản khu vực với MPV 7 chỗ bán tại Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaldVSWozUks4MXZ4QUlzM1cxWmFpbTBYS3ZqWDhIWXgyWXA4SW1sT1BFM3ZYWmZFMWJDQkRYM1JpTnpWaXdjQXpSWEpGSS1iVWNNRGYycURTR2x0RDlLWnNKMng1V3hrRXczaDMzTE1meDVtb0Z1VDdING1GNldKd3VMZ0RoTGlwQlhjdEJKRUhNdHNwTGg2cGVTaVJ5eVR6WnRN?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "So sánh Xpander HEV, Veloz Hybrid bản khu vực với MPV 7 chỗ bán tại Việt Nam CafeAuto.Vn",
+      "title": "Tin xe 3/7: Mitsubishi Attrage nâng cấp ADAS, Siêu SUV Lamborghini 810 PS ra mắt",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdi1oLWZ1TFlHTlIyNllJSW00RTg3VkltZDNDQjZORUNSY1BESXJaaDVuMlA0TDdZam5sTWRqdkhMNFlBdkJtNzlVdmlkY2RjTkpzaElYcEdzaUFPMGVUNTFYM0lManlLSFJtT2xPa2RNYm1ESkduN09fRUdBa2YyRVFSS1J6T0MwZnlhU21qeFI0YmF3ZXBqWHp1bURtTkNrbEJxV3RLZzNVM3h4bUdhSXAxUQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 20:54:51 GMT",
+      "summary": "Tin xe 3/7: Mitsubishi Attrage nâng cấp ADAS, Siêu SUV Lamborghini 810 PS ra mắt Baolangson.vn",
       "thumbnail": "",
       "vehicleType": "four_wheel",
       "makers": [
         "Mitsubishi"
       ],
       "categories": [
-        "EV",
-        "HEV"
+        "Launch"
       ]
     },
     {
@@ -3820,6 +3746,22 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkR0WTRPVEMzck5EWW9iLXpjcTU5NlJWUXhGZVc5SXNCQ1BPUkZHeTAzWE44TjlmY2Q5b2NxVXlFMTdvRW9LS0s2M0FLLWlXN3dLNk90ZU16QWxmeWZmQjFvWWotX0xTLTU1dE5YRFdTOTdPQUxSQVpCUmI5d2lqQ0N3OFFKZWJ2d3FXZE96R09aMXBkOG9HTTZnQVVUbHFuSnk0?oc=5",
       "publishedAt": "Wed, 25 Nov 2026 03:30:29 GMT",
       "summary": "Mitsubishi Xpander 2026 khu vực khác gì bản đang bán tại Việt Nam CafeAuto.Vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_1efe4a3f49",
+      "source": "Tin tức 24h",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Xpander có đáng mua cho gia đình 7 người?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1F2NExyY2lvMFpKLUV2Y2NMdzM5NkpMODZzQzRZd05HVjZmWVVPRmQ0dEZfN25vQVc2WEV2VVNzQzhLLXJlTFBlcnRpQkJpZHB3LVFvZFZXbDZzY1FmUy1xblBueXhid0hVdXdaS0tlZEdJNVVFZHVrajJIU1BIcEVaMjZNTWM5a2gwQ1A3Z2dxblJ3bHVfN2tIcTBRUQ?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "Mitsubishi Xpander có đáng mua cho gia đình 7 người? Tin tức 24h",
       "thumbnail": "",
       "vehicleType": "unknown",
       "makers": [
@@ -3968,25 +3910,6 @@
       ]
     },
     {
-      "id": "google_news_4843d1fc43",
-      "source": "xehay.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander 2026 sắp ra mắt Việt Nam: Hệ truyền động hybrid 48V, tiết kiệm xăng",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaDNZUWhjQ1l1VkdYQU9CUFlnRnFROFNVajlLTTE2ZmZOa1RDOEtpSFRtYkFnTG1KbGFMMXEyTWRsMDBudGhHdzJjUm5FaFVyamNOVTY3ZElqbzlTMExNckwtSy0xNWFxNzFNN2RiNXNTeWtVUXg2VWhTMjNJaFdxM2xUZjJkMmdGTmhtSlhmN1RqeW90eDg0alhfNzliUkdiUkVteXpyb2V2aUV3UFFtUVk2NGxIT281TUEtbmxVbDE?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi Outlander 2026 sắp ra mắt Việt Nam: Hệ truyền động hybrid 48V, tiết kiệm xăng xehay.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "HEV",
-        "Launch"
-      ]
-    },
-    {
       "id": "google_news_63f778133a",
       "source": "Yahoo Finance",
       "sourceCategory": "googlenews",
@@ -4021,24 +3944,6 @@
       ]
     },
     {
-      "id": "google_news_ecb759a111",
-      "source": "Whatcar.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander thế hệ mới lộ thông số động cơ tại Việt Nam, mức tiêu thụ từ 6,71 lít/100 km",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1lkY1lRS1R0RE9GaDdZenNtRjFlRi1HVUgtU2pSZ2NmRVF6OFdkLWpTZDBMZGtMb0VuYk0tWUx2bDVGaWhTNzEzZ29URlBoYUFlR3gwbFpNdnVDWUVycmNNV05LSmpKenFpeG9NbXRqUlFUalFINkRXMW9kSUczSTBEckF4ak56MGd5Wk55ZjNxR01OelhWV054eDJnTVJSMFNSQy1LOG40NlUwY1hhR05vV2RLMHNkSzhr?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi Outlander thế hệ mới lộ thông số động cơ tại Việt Nam, mức tiêu thụ từ 6,71 lít/100 km Whatcar.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Sales"
-      ]
-    },
-    {
       "id": "google_news_2a1d41742d",
       "source": "Báo Tuổi Trẻ",
       "sourceCategory": "googlenews",
@@ -4047,6 +3952,22 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1hNWG1oM01BTXV0RzVrT2ZEckhkSmJIYW90QkJyU2dWa1BfSmRUNGNKXy1rS1FvLW5DMTcwZHAyVlpZcWZPTnBjSmlLNWYyUG5zdUJva2xtYUhCV05XT1B0V1BDdDNXalpXaUs2Qy13ZWM2dHlXeUEzdzZmbUVWS2tEWUZyTDlHM3E4YVlPR1RtQjJzT2NrSG4za0c4VElJQzFvRXBfYjN5cTVkeXptcTFVX3RLeWprNnVmUUpyMzNVYS1lOVB2SDB6QQ?oc=5",
       "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
       "summary": "Tin tức giá xe: Mitsubishi Attrage giảm tới 105 triệu, bản cao nhất thực tế giá như xe cỡ A Báo Tuổi Trẻ",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_5915869741",
+      "source": "autopro.com.vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Attrage tiếp tục xả kho giảm sâu tới 105 triệu đồng, bản cao cấp thực tế chỉ ngang xe hạng A tiêu chuẩn",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZWdPdlJyVFJnSDljS3Zsd3ptX05zeHI5Wnd2X3pFUElKS3NxZlFoSUI2aDhnalJzZ2lETFBkUDlDekp4UjB0c3pEd2gzdHhKLVVlb19KXzBHdGY1UlBLbDZvTGJDVHRGd3BKcXJra2ZOa2JYdnBrcjMzZFNTRDVycnRJenFaa19zQVBsenQ1NmVDVEFDaDloTllTVzhSQXdZRE1NMmRyUC0wX1d6ay0tdW9MeDN0bnRvVU1ON3o0TWcwalRyVUNlc3FMSUJMYXplY3lyWWxtUWxjdG5RYVNQZEpMa3pJQjB2LTg4TzRoQUM?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "summary": "Mitsubishi Attrage tiếp tục xả kho giảm sâu tới 105 triệu đồng, bản cao cấp thực tế chỉ ngang xe hạng A tiêu chuẩn autopro.com.vn",
       "thumbnail": "",
       "vehicleType": "unknown",
       "makers": [
@@ -4141,75 +4062,6 @@
       ]
     },
     {
-      "id": "google_news_8dcd3f32ae",
-      "source": "Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Giá lăn bánh xe Mitsubishi Xforce tháng 11/2026: Giảm không “phanh” rẻ hơn Honda City",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2J3czlBUG9WVUNfVUY1RDRZSWtCbEpNeUJKakU0R0ZaTnRIdzBBSnZnbjJMVlU0eHFJcHJ5WE44SER6Wkttb2dLVU1nZHpoMU53UTNHeEY0RElYVVpITnczc1N2OV83aUM2dDAxR1ExeHY0aF95LTF3cXNIR1pVZDcwLUNoZ2s2c2x0ZHItbGJXOHpLVWEzWGtHakxHU3phNWFBNGkwNWozcVdNUXhzRVhKbVYzVmFDOXc?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "summary": "Giá lăn bánh xe Mitsubishi Xforce tháng 11/2026: Giảm không “phanh” rẻ hơn Honda City Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi",
-        "Honda"
-      ],
-      "categories": []
-    },
-    {
-      "id": "google_news_5a50b90ea9",
-      "source": "VTC News",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Tin xe 15/11: Mitsubishi Outlander mới sắp ra mắt Việt Nam, nhập khẩu từ Nhật",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnNaUGEta0FNTUlBd0VNZE0wTkpqX0FqZExRTF85WGJBd0xpbUpZcXJXa0RFYUd3RFN2UkVuWUpkMTM1bFlxUHBrYUZvcU50a1dYMDVkWFZVM2l5SlkxSkFXMUxoRFF6U0pNdi1YOFlKbjRGcHBRZEdnTUl0M1R1Wkt5ZExhbFRSbTNkYmt2YmFTRmFHRnlWUVNVc2c0bkNzNjNSN3QxWWtyYk1LaWc?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "summary": "Tin xe 15/11: Mitsubishi Outlander mới sắp ra mắt Việt Nam, nhập khẩu từ Nhật VTC News",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
-      "id": "google_news_389cc0bc0b",
-      "source": "autopro.com.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander thế hệ mới được xác nhận sắp ra mắt Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX2NRSlJ6UzIzZnl6cmpIZ3ZEd0pYTExsdmVDRTdMTFVfWV9Gdmp0QzAyTERXNEVON3BjMDZ4RGV6U2tkRGUweXp6TW9IQ2NiOWVHeVJkelU1ZWpvbm9Sa295OUZ0M2JWMzJrV0FaVGZCVm9kRU9Tc0wyLXZJcC1IamtUcWlqTHUxSHY1RlBITDhsOVV2MWl3c0NrbFRGejhiV2ZSSWFVWTBwSlB1UVRxU1ZGaXVmcThFRmRXc3pab3pwaWl3dk13N0V5T2Nqdm9fMGtBMTJPRXplWmZOT0dmUkh1YllRVUNWbUVBelB2RVlaTkVjY1E?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi Outlander thế hệ mới được xác nhận sắp ra mắt Việt Nam autopro.com.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
-      "id": "google_news_625c7ddaf3",
-      "source": "VnEconomy",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi mở rộng ưu đãi cho bộ đôi Xpander và Xforce dịp cuối năm",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlJmREFOQm1VSWNaQXRlZkRfODBDd1dVVUxNMlFwUU1NOERXMTdTVGpmMGVZbkp3eGtja3NtVVl3d1hMTktoLUNfdUNCTXp0UDQ3Y1RoMExFaTRhU3c1Z1ZCNkc4VjA3OG1Ic1B5OVRvdEE0WmlTT0dGSW9nU0djQXVrOGdyYk9lNXptQng1cloyekhoWU5ZQkVBZGl6LTZTakVuTHRB?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi mở rộng ưu đãi cho bộ đôi Xpander và Xforce dịp cuối năm VnEconomy",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "google_news_0d817f2ef0",
       "source": "Báo VietNamNet",
       "sourceCategory": "googlenews",
@@ -4241,22 +4093,6 @@
       "categories": [
         "EV"
       ]
-    },
-    {
-      "id": "google_news_8ada9a2141",
-      "source": "Thanh Niên",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander đời mới 'trễ hẹn' thị trường Việt Nam bao lâu?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGt5RldCUXgwVlBnYVAzckwzS1hfcnp5dXBqd0NsUXA5TlEyMHJDTmM5TFhNS1kwaGk4OXFnUENiVHVONmF4NXdOTzI0QjlDblQzNEhzX3N4U19EZFRnU0pkUmxEZDA5TXJ3Qk9lb3FhdG5TcDNUUWd5SDc4eWNQRnlTbTNRNXVSYnpxR3k5TkJOd1lPTWV0emNoM2xPTDVkeGxqQnplZ1ZmQ2dU?oc=5",
-      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi Outlander đời mới 'trễ hẹn' thị trường Việt Nam bao lâu? Thanh Niên",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
     },
     {
       "id": "google_news_69b0b9530d",
@@ -4311,22 +4147,6 @@
       ]
     },
     {
-      "id": "google_news_bc5f603ffb",
-      "source": "Báo Dân trí",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Xpander thêm trang bị tại Việt Nam, giá tăng nhẹ",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVVo2cFBrcUtTbmc2b0RTQnBHRDk4bGcyU01hUUNzQzlyQjFzdXRCOWZTdk5fa0pYVkd1eU9Dcnp2Y1l3OEYzSlJGbHRQN2R3anlXTlV0R1JNVEhvVlhfaDRvOTVMNkZ6bl9QWXhJM2NDTzRMeVUtNXN5X1gzZnNpMWZ1Y2JiaklsdFFTY3oxOUdZS245bmllOUdrLXp3b21KSHBIVGw0MzRTRWQ3U3VZWHktcnk?oc=5",
-      "publishedAt": "Sat, 07 Nov 2026 08:00:00 GMT",
-      "summary": "Mitsubishi Xpander thêm trang bị tại Việt Nam, giá tăng nhẹ Báo Dân trí",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "google_news_ff56c7988d",
       "source": "Cộng đồng xe Việt Nam",
       "sourceCategory": "googlenews",
@@ -4359,6 +4179,24 @@
       "categories": []
     },
     {
+      "id": "google_news_76461ee563",
+      "source": "Báo Tuổi Trẻ",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander sắp ra mắt Việt Nam có bản mới hầm hố nhất từ trước đến nay",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTm5NR2tuSm9QdEJpS1VzMFBQdGl1MGcyTl9wWlhsX3o0NU51VjZqaFIzRzAtaDNoZjlHdlpkS0tyQlcyQmRRQjl4N1N1cWNnZEJlYTFYODlvUXVwMFNsNWNPME5qQlFnWGphcW1qWERidmVVVUQ2UU1YbXFTa1otNnozOU0xa09pMjJqN1k4SjZsbmVEcmJHZGtmajRrYTJOd2pjWGZvVXV4eUNSSUI4VnJqa0F1SUJPd3gwRG80aw?oc=5",
+      "publishedAt": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Outlander sắp ra mắt Việt Nam có bản mới hầm hố nhất từ trước đến nay Báo Tuổi Trẻ",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": [
+        "Launch"
+      ]
+    },
+    {
       "id": "google_news_32a9846b49",
       "source": "VIR",
       "sourceCategory": "googlenews",
@@ -4374,6 +4212,24 @@
       ],
       "categories": [
         "EV"
+      ]
+    },
+    {
+      "id": "google_news_7ba3a80bce",
+      "source": "Báo Tuổi Trẻ",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander đời mới lộ rõ ở Việt Nam, ngày ra mắt dự kiến không còn xa",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWWtFS19wZm9wc0lDem5TWjJzeVQzVmo0bEd4VXBxTnZRdmNLSG1JOE5RZUVFdGN3MVF6Z3l2Ri16OUp1SkMzdlJXZnpWa3d3OFpaVHlBejJsMk5sTUNvenp6cUgxXzVWUHIwVFI0dW1NMDlibTVTUFRHUWtDd1dudG52V0o1UE9XUTJIV0JZaUpDdnA0WVR3cm5UbnhTRHVzTEYyU09PTHNCcW81a3lnQkpObmJ6UHZsYWhj?oc=5",
+      "publishedAt": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Outlander đời mới lộ rõ ở Việt Nam, ngày ra mắt dự kiến không còn xa Báo Tuổi Trẻ",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": [
+        "Launch"
       ]
     },
     {
@@ -4411,6 +4267,22 @@
       ]
     },
     {
+      "id": "google_news_0bb17f1123",
+      "source": "Báo Tuổi Trẻ",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "'Mitsubishi Outlander mới vào Việt Nam hơi muộn, giá khởi điểm dưới 1 tỉ đồng mới dễ cạnh tranh'",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQalYxV1o5R3dyS0lTcjBlMGptbzh3V0pyenVzcmdVMVR1allyd2VTS3h4NGpmdlJIVlhCN3VNSGhjUllEQkpmRmMtcURnczJNNE9IZDd0R0FTSVdGUEdIYTNqLXJIa1JqRzN0eFotMm1jUThLZUpFSGJsR0xaakpMX3dGZVVOQ2pKWnlZaWhXa3FVRm5SLTVZbWcwRjBGV0JydGQ0amtaLUVCWEhPRG82ZFRsamdRZmhZVWVFVnNBUHBpWm9VY1lXM2IxeHhPVHJG?oc=5",
+      "publishedAt": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "summary": "'Mitsubishi Outlander mới vào Việt Nam hơi muộn, giá khởi điểm dưới 1 tỉ đồng mới dễ cạnh tranh' Báo Tuổi Trẻ",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
       "id": "google_news_b1e519abd1",
       "source": "Báo Tuổi Trẻ",
       "sourceCategory": "googlenews",
@@ -4429,6 +4301,22 @@
       "categories": [
         "Launch"
       ]
+    },
+    {
+      "id": "google_news_d0b4875402",
+      "source": "Báo Dân trí",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander thế hệ mới lộ diện tại Việt Nam, giá khó thấp",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaU44MDlWSnJMbmZJR2t5ZloyX3ktS0N4RXM0cjhKLTRVOWZjVXJhMG41NVh0VnNwZDBmMndIYndNTkNDM3lSNDdhX0gyUlRIcVY5cVVOWHJuZnoyWnJfTkRSYWRZOWkzVE56SXFDeVA0SEZfRmVZMlJyTDZxQm9nZFN3eEUwN3dzVm1hN2NaMlpuNVd3ZmYzMjkxSk1kQm13aGtFRGtPVnVaSi1FUzNwZThXaHBoZ1VjcktUcFR3?oc=5",
+      "publishedAt": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Outlander thế hệ mới lộ diện tại Việt Nam, giá khó thấp Báo Dân trí",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
     },
     {
       "id": "google_news_252679b431",
@@ -4469,6 +4357,22 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdzl5dG9acXZjVlFCZDRETWJUYVRSbjZHTUZhbG5RNDRUWm14Z2FtWkxBaFMxWTF4WkZwNmwwOW4wV3dENUdWRUQzRlpDeWJ0NW9MemxLQ2szclhMOXIzX2xFSURBVWNuaU5uaWthV3Vjd0wtTzJ3V01wWlFaelBRbFk0ZklIWDBJZWZGbWUzSjZveENLY1Ixa3VSV1V2blplLUFweUdlQ3I4dktvZmZ5WUJGaGhqOVktNjlpY1ZaMnFTc244RF81cVJ6OFRkdmc4UGVISU4wYTRqZkNtRE5NTnVWMmxqWTQ?oc=5",
       "publishedAt": "Thu, 08 Oct 2026 07:00:00 GMT",
       "summary": "Mitsubishi Materials Taps Vietnam For Tungsten As China Alternative, Nikkei Reports TradingView",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_b7c13c675d",
+      "source": "Báo Công Luận",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander dự kiến trở lại Việt Nam và có bản nâng cấp mới",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUtzeDNtS3lSb21CRXlhb1hxMkZ6akRiOE85QzZ2eFNLamtRTkxCU2pjcmVKcFlmQWVRQnFPTlQ1V0pVQllWRVVHTDEtbE85OVZvblJDZkdfcEpHUXZCandNQ0FTaHRXaWV2eTQwYnAwaE9kMTZKTm0zM1RicFp1NXlPMS14aWdPcVd0NEV6WUstTkdQd2x1WElDdl9XNGVyQTNURlduQQ?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Outlander dự kiến trở lại Việt Nam và có bản nâng cấp mới Báo Công Luận",
       "thumbnail": "",
       "vehicleType": "unknown",
       "makers": [
@@ -4520,6 +4424,72 @@
       "thumbnail": "",
       "vehicleType": "unknown",
       "makers": [],
+      "categories": []
+    },
+    {
+      "id": "google_news_b5c3f2dd47",
+      "source": "thuonghieucongluan.com.vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Motors Việt Nam kích cầu tháng 9 với ưu đãi 100% phí trước bạ cho toàn bộ dải sản phẩm",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjJJbTZGRnk0bm1JWjRyUkRwVkJwdEhvZmlFTEl1WTZSU0dKd2dteG5JOGJfNGFaR210Si00UXZjMzQ2bHZtOGR4LTlxZ2Q5Q2xWUVNSLXhkWkZTYzA4YXlmVGJGTWtOcC1aOUZHNWk4d0xhU0lRMVF3N0VGTmFNcFZXWWJQT3ZOT2VVZGVFR2luQXJveFVrbkkyUnd4S3BZVmlWdXhKd25hTVhFVkMwNF9EaEpkbEdlcnphWUxrbVJTMzB0QXNnZkYzZEhWS3l0eV94WGlaaDlnTTQ?oc=5",
+      "publishedAt": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Motors Việt Nam kích cầu tháng 9 với ưu đãi 100% phí trước bạ cho toàn bộ dải sản phẩm thuonghieucongluan.com.vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_c2c23afcc5",
+      "source": "VnExpress",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander sắp bán trở lại ở Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0xUbjdYajZTOTA0Sk5XejdZaGN1VDdCRW5ZY21FbXlCRHpjQ2I0RTE5UlgzX1FEbkdNa3RLWjJ1SS1XUlBzNS04RHRHQmJqVWFSV3lFU2pSa2NxZF9lN2pUcTJVX1RpWjh2NVNPRUthdHZmaEUxUUNOYkFQelZrSVR1WXNvb1hreGc?oc=5",
+      "publishedAt": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Outlander sắp bán trở lại ở Việt Nam VnExpress",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": []
+    },
+    {
+      "id": "google_news_ccda03afd1",
+      "source": "Báo Tuổi Trẻ",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "'Mitsubishi muốn đưa xe hybrid về Việt Nam, trở ngại không ở giá bán hay nhu cầu'",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlnaG8ydU9KaGgxQldBSEFDeDNjZlktVE9QZzhFaGhIdGRYdzZIWTBpd1E4bU0yRVQzUWdUd2x5N0FQdTRSX3dySmYwY3RHejNMNVNaNGpPOEVpZ2syb1Q4SkpIbWZpeERlZWpmR1JnNXNuejZIRVJXczZkWFNrOEJCMXZGRU53bERCaWl3SHo5MlF1MUxoZGlmR0ZqTUZ5OUJNM3dXNDEwaEZvRVlSbEt1aFRxVTJmZjFPdw?oc=5",
+      "publishedAt": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "summary": "'Mitsubishi muốn đưa xe hybrid về Việt Nam, trở ngại không ở giá bán hay nhu cầu' Báo Tuổi Trẻ",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": [
+        "HEV"
+      ]
+    },
+    {
+      "id": "google_news_bf3bcfc42d",
+      "source": "Báo Tuổi Trẻ",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander đời mới chốt về Việt Nam ngay năm 2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOW52RUR6Q3FFQ2p5UVlGVmdvQzNoODRoZDgzbVVneUtFbXhwRG40dExFTFZYS2xEWnpiM2JXeDZYNEVILW5BVWpzcXhyMmZTSEJOeUdWZmFoWWVPZ0NGT1EzM0FXeWFQS2ljN2JiM20wcmtCWnViOTU5eGhPV3ZZZFE5eTVoQ3hIZkZINkl4b25GM1hVNm13clRVV0hNZGdVS09J?oc=5",
+      "publishedAt": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "summary": "Mitsubishi Outlander đời mới chốt về Việt Nam ngay năm 2026 Báo Tuổi Trẻ",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
       "categories": []
     },
     {
@@ -5837,6 +5807,50 @@
       "categories": []
     },
     {
+      "id": "tuoi_tre_5f6f9b9821",
+      "source": "Tuoi Tre",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Tin tức giá xe: Loạt xe Omoda & Jaecoo được hỗ trợ 100% lệ phí trước bạ, có mẫu còn từ 459 triệu",
+      "url": "https://tuoitre.vn/tin-tuc-gia-xe-loat-xe-omoda-jaecoo-duoc-ho-tro-100-le-phi-truoc-ba-co-mau-con-tu-459-trieu-10026120915524899.htm",
+      "publishedAt": "12/9/2026 7:00:00 PM",
+      "summary": "Nhân dịp kỷ niệm 2 năm hiện diện ở Việt Nam và khánh thành nhà máy sản xuất ô tô tại Hưng Yên, Omoda & Jaecoo triển khai chương trình ưu đãi lệ phí trước bạ, lãi suất và hỗ trợ tài chính cho khách mua",
+      "thumbnail": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/c5-shs-h-so-huu-cong-nghe-hybrid-tu-sac-mang-den-kha-nang-van-hanh-on-dinh-va-tiet-kiem-nhien-lieu-179680560624170408214-107-0-1707-2560-crop-179680603869077270564.jpg",
+      "vehicleType": "four_wheel",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "tuoi_tre_3dc6328161",
+      "source": "Tuoi Tre",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Hai ông cháu tự chế ô tô điện cỡ nhỏ tại nhà, lái như xe máy",
+      "url": "https://tuoitre.vn/hai-ong-chau-tu-che-o-to-dien-co-nho-tai-nha-lai-nhu-xe-may-100261209143755455.htm",
+      "publishedAt": "12/9/2026 4:00:00 PM",
+      "summary": "Thay vì cải tạo một chiếc xe có sẵn, hai ông cháu tại Ấn Độ đã tự chế tạo một mẫu ô tô điện từ khung gầm đến thân vỏ, hướng tới phục vụ nhu cầu giao hàng trong đô thị.",
+      "thumbnail": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/hai-ong-chau-tu-che-xe-dien-4-banh-sieu-de-thuong-tai-nha-de-02-179680154132966026183-64-0-544-768-crop-17968017749951437479308.jpg",
+      "vehicleType": "two_wheel",
+      "makers": [],
+      "categories": []
+    },
+    {
+      "id": "tuoi_tre_c629a21961",
+      "source": "Tuoi Tre",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Quốc hội Mỹ muốn cấm nhập ô tô Trung Quốc đến... năm 2042",
+      "url": "https://tuoitre.vn/quoc-hoi-my-muon-cam-nhap-o-to-trung-quoc-den-nam-2042-100261209144817959.htm",
+      "publishedAt": "12/9/2026 3:12:00 PM",
+      "summary": "Dự thảo Đạo luật NDAA 2027 của Mỹ có nhiều điều khoản hạn chế nhắm thẳng vào Trung Quốc, trong đó có đề xuất luật hóa quy định cấm nhập ô tô Trung Quốc đến tận năm 2042.",
+      "thumbnail": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/voiture-chinoise-byd-seal-au-sal-17117980003321401939695-23-0-663-1024-crop-17968024076211605563562.jpg",
+      "vehicleType": "four_wheel",
+      "makers": [],
+      "categories": [
+        "Policy"
+      ]
+    },
+    {
       "id": "tuoi_tre_748003021a",
       "source": "Tuoi Tre",
       "sourceCategory": "general",
@@ -6475,58 +6489,6 @@
       ],
       "categories": [
         "Sales"
-      ]
-    },
-    {
-      "id": "tuoi_tre_bc4984ab54",
-      "source": "Tuoi Tre",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Sạc xe điện ở chung cư sắp thay đổi: Chủ sở hữu 2 ô tô điện nói gì?",
-      "url": "https://tuoitre.vn/sac-xe-dien-o-chung-cu-sap-thay-doi-chu-so-huu-2-o-to-dien-noi-gi-100261202170713426.htm",
-      "publishedAt": "12/3/2026 10:00:00 AM",
-      "summary": "Từ ngày 15-12-2026, các chung cư phải áp dụng những quy định mới về khu vực để xe điện, sạc điện và đổi pin. Trong vòng 6 tháng kể từ ngày thông tư có hiệu lực, chủ sở hữu hoặc đơn vị được ủy quyền ph",
-      "thumbnail": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/sac-dien-1796272485945568217190.png",
-      "vehicleType": "four_wheel",
-      "makers": [],
-      "categories": [
-        "EV",
-        "Policy"
-      ]
-    },
-    {
-      "id": "tuoi_tre_3f8b192dbb",
-      "source": "Tuoi Tre",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Tin tức giá xe: Ford Mustang Mach-E được ưu đãi thêm 300 triệu đồng",
-      "url": "https://tuoitre.vn/tin-tuc-gia-xe-ford-mustang-mach-e-duoc-uu-dai-them-300-trieu-dong-100261203071350123.htm",
-      "publishedAt": "12/3/2026 8:15:00 AM",
-      "summary": "Ford Mustang Mach-E tiếp tục được đại lý áp dụng thêm 300 triệu đồng ưu đãi so với đợt trước, đưa giá bán thực tế xuống còn 1,399 tỉ đồng, thấp hơn cả mẫu SUV điện Trung Quốc BYD Sealion 8.",
-      "thumbnail": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/ford-mustang-mach-e-viet-nam-2-1796254102070-1796254104963298346628-1796256619033-17962566203731243549184.jpg",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "BYD",
-        "Ford"
-      ],
-      "categories": []
-    },
-    {
-      "id": "tuoi_tre_a6d752f7aa",
-      "source": "Tuoi Tre",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Chery làm loạt xe máy độc lạ: Có xe điện sạc bằng máy xăng, có mẫu như mô tô nước trên cạn",
-      "url": "https://tuoitre.vn/chery-lam-loat-xe-may-doc-la-co-xe-dien-sac-bang-may-xang-co-mau-nhu-mo-to-nuoc-tren-can-100261202143612677.htm",
-      "publishedAt": "12/2/2026 7:13:00 PM",
-      "summary": "Chery đang mở rộng hoạt động sang lĩnh vực xe hai bánh với thương hiệu Cinnox. Ngoài xe máy điện dùng động cơ xăng để sạc pin, hãng còn gây chú ý với thiết kế xe có bánh sau không moay-ơ, tay lái có t",
-      "thumbnail": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/2/chery-cinnox-grow-c3-17961968045021687946831-0-39-416-705-crop-17961968556481525242389.jpeg",
-      "vehicleType": "two_wheel",
-      "makers": [
-        "Chery"
-      ],
-      "categories": [
-        "EV"
       ]
     }
   ]
