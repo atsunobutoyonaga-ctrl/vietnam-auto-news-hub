@@ -1,17 +1,15 @@
 {
-  "lastUpdated": "2026-12-15T16:54:39.581234+00:00",
-  "totalCount": 406,
+  "lastUpdated": "2026-12-15T23:30:53.070042+00:00",
+  "totalCount": 402,
   "stats": {
     "totalRaw": 450,
     "excluded": 26,
-    "afterDedup": 406
+    "afterDedup": 402
   },
   "sources": [
     "ANTARA News",
     "AutoPro",
     "Automotive Logistics",
-    "Baolangson.vn",
-    "BÁO SÀI GÒN GIẢI PHÓNG",
     "Báo Cao Bằng điện tử",
     "Báo Công Luận",
     "Báo Dân trí",
@@ -19,7 +17,6 @@
     "Báo Tiền Phong",
     "Báo Tuổi Trẻ",
     "Báo VietNamNet",
-    "Báo Điện tử An ninh Thủ đô",
     "Báo Đấu thầu",
     "CafeAuto.Vn",
     "CafeF",
@@ -34,7 +31,6 @@
     "Logistics Manager",
     "MRI 三菱総合研究所",
     "Mitsubishi Corporation",
-    "Mitsubishi Power",
     "Người Quan Sát",
     "Nikkei Asia",
     "Oto.com.vn",
@@ -44,11 +40,9 @@
     "Thanh Niên",
     "Theinvestor",
     "Tin tức 24h",
-    "Tinxe.vn",
     "TradingView",
     "Tuoi Tre",
     "Tuoi Tre News | The News Gateway to Vietnam",
-    "Tuổi Trẻ",
     "Tạp Chí Autonet",
     "Tạp chí Thương trường",
     "VIETTIMES",
@@ -63,6 +57,7 @@
     "Whatcar.vn",
     "Xedoisong.vn",
     "Yahoo Finance",
+    "Znews",
     "autopro.com.vn",
     "marketscreener.com",
     "offb.vn",
@@ -72,6 +67,40 @@
     "商船三井"
   ],
   "articles": [
+    {
+      "id": "vnexpress_159bdb523a",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Honda Transalp 2027 bổ sung ly hợp điện tử, giá gần 323 triệu đồng",
+      "url": "https://vnexpress.net/honda-transalp-2027-bo-sung-ly-hop-dien-tu-gia-gan-323-trieu-dong-5156028.html",
+      "publishedAt": "Wed, 16 Dec 2026 05:30:00 +0700",
+      "summary": "Mẫu adventure 800 phân khối tinh chỉnh thiết kế, bổ sung công nghệ và tính năng.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/hondatransalp20273-1797319264-8826-1797319587.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VfuEmZadSGinW7ytwX0XPQ",
+      "vehicleType": "unknown",
+      "makers": [
+        "Honda"
+      ],
+      "categories": []
+    },
+    {
+      "id": "vnexpress_ba13788ae7",
+      "source": "VnExpress",
+      "sourceCategory": "general",
+      "sourceTag": "RSS",
+      "title": "Những xe gầm cao bàn giao nhiều nhất tháng 11",
+      "url": "https://vnexpress.net/oto-xe-may/v-car/doanh-so/nhung-xe-gam-cao-ban-giao-nhieu-nhat-thang-11-5156371.html",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:00 +0700",
+      "summary": "VinFast VF 6 lần đầu tiên leo lên đỉnh bảng xếp hạng doanh số xe gầm cao, VF 8 giữ hạng hai, trong khi VF 5 duy trì thứ ba.",
+      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/Gamcao1-1797319770-3475-1797320264.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cfHxS88dlhNrNPR8Bgc7bg",
+      "vehicleType": "two_wheel",
+      "makers": [
+        "VinFast"
+      ],
+      "categories": [
+        "Sales"
+      ]
+    },
     {
       "id": "google_news_c03c790095",
       "source": "CafeAuto.Vn",
@@ -694,22 +723,6 @@
       ]
     },
     {
-      "id": "google_news_d1acb69807",
-      "source": "Báo Điện tử An ninh Thủ đô",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "P-8A Poseidon và sự kết hợp với UAV Triton trong giám sát đại dương",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDlfQ0dZTTJVcFhDdkxweldMeUZXRlV4NnVKcFdVcVNBSnNPRG9jcG1mU2Y2a2JuckEwakVjYlJuMm5mNDE1WE84Z2YtelgzQ2NtY1JBUXNtYUduU001SlF0M3p1YWJuSS1qdXZkc0JHazNjU2F4bjFVellRRVNGSzEwX0R6R2t3UTFXa2dranAxWlFDUDJPMjRGdXFENEFsVUtUaTBVTTNydw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 01:58:07 GMT",
-      "summary": "P-8A Poseidon và sự kết hợp với UAV Triton trong giám sát đại dương Báo Điện tử An ninh Thủ đô",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "vnexpress_af114fac1e",
       "source": "VnExpress",
       "sourceCategory": "general",
@@ -808,22 +821,6 @@
         "Mitsubishi"
       ],
       "categories": []
-    },
-    {
-      "id": "google_news_ef6890a1e0",
-      "source": "autopro.com.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Biến động doanh số tháng 11: VF 2 lập đỉnh mới, Xforce vượt Yaris Cross, Palisade gây bất ngờ",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlNhX2JNUktXYWlDcG1YQzVvcUQ5Z25lNkJSTWJKbDY3cE5JOUZpV0NOVUNNN2dkd0ZGU1BqcXJVQTRFYlhnOVpiUm13TDZYUmdOMXlEZnhHTG5MSE9JSmFxZG9vQlU1RFFKdDF6aTRBeHV0TjlYaVRQdEpfbTFSWEo0STFTZGN1aEE?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 00:42:51 GMT",
-      "summary": "Biến động doanh số tháng 11: VF 2 lập đỉnh mới, Xforce vượt Yaris Cross, Palisade gây bất ngờ autopro.com.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [],
-      "categories": [
-        "Sales"
-      ]
     },
     {
       "id": "vnexpress_3293be992c",
@@ -970,6 +967,23 @@
       "thumbnail": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/14/cho-den-do-qua-vach-ke-co-bi-xem-la-vuot-den-do-thanhnien-1793683918491453354322-1797228371713526857597-0-166-941-1672-crop-17972283826231367389147.jpg",
       "vehicleType": "unknown",
       "makers": [],
+      "categories": []
+    },
+    {
+      "id": "google_news_b8e89e9c4b",
+      "source": "CafeAuto.Vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Hyundai Stargazer tăng ưu đãi cuối năm, ép sân Xpander",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXB4YXBrZ09uaHdIRUxCZUVQU0Jqd3VJSC1HS053MmYzbmFWSkJoM29zU3V5dnREZ1FmUnVyR1g3Qk9fY2lfWm9qeXJxclFvdGFoMDZaWDBuOWtBRHpXSklZR3lMZ290YVg2dW9tNDRwV0swdndaSTUtZjBod0ZDdjJTYWstRFh2TFFlNUswcElJOUoyb2pNSmtoLXZpMmp4YnBUT2loZ1VRZHpLX3dlQ0VBZzVNMmxFSDBzdTUtcWVpTnVN?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 12:24:09 GMT",
+      "summary": "Hyundai Stargazer tăng ưu đãi cuối năm, ép sân Xpander CafeAuto.Vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi",
+        "Hyundai"
+      ],
       "categories": []
     },
     {
@@ -1941,23 +1955,6 @@
       ]
     },
     {
-      "id": "google_news_0dafccb59f",
-      "source": "Báo Tiền Phong",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Xpander tăng tốc, Toyota Innova Cross hụt hơi trong cuộc đua MPV",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjdLem8wazBCOVd4Rl9nMXVqekMwWENNcTVOOG5vbk9kNmN4VF9iODVQbUJhRFpHMGwxZEpuTl80QnlVM0J3ZjBDOXFzSkpCcjNrWVFuR0FIcllVQmVYUjZOZks1XzRoTmV6aDk5RTVNWVlfNUl6VjNwVlZZdGdMMDk5V3JOSEtvcDB6SXNWQ3ZSWWw5cEpmWWpPeWY1UHpQTElOVkd3Wmx5dWlubWxUSQ?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 03:28:03 GMT",
-      "summary": "Mitsubishi Xpander tăng tốc, Toyota Innova Cross hụt hơi trong cuộc đua MPV Báo Tiền Phong",
-      "thumbnail": "",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "Mitsubishi",
-        "Toyota"
-      ],
-      "categories": []
-    },
-    {
       "id": "thanh_nien_295ce8085f",
       "source": "Thanh Nien",
       "sourceCategory": "general",
@@ -2006,6 +2003,23 @@
       "categories": [
         "HEV"
       ]
+    },
+    {
+      "id": "google_news_f519453ac4",
+      "source": "Znews",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Hai bản cao nhất của Mazda CX-5 - Mitsubishi Outlander mới khác ra sao",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3RWS0Y4SGFVRzU0SHhheVdFNGJpV3lGNkFGWWZNRVBlSW1yQWs4OEFRYkJjVHA2blZoWFhwWWZ3VHhpYnNQSUR3T0hGbTFNcGlSV1I4UjdRVkRIR3RUbGNUWHRVZVRRN09lcTZCTWJ1dEFNVkpLYVhXLXFoOFFkRzVMN2xXem1Ta3JjMGppR3FZbjhjM0Rfb2NGQ0wxN1BseVRCaGYyQXdNZVlDTE13?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 01:17:04 GMT",
+      "summary": "Hai bản cao nhất của Mazda CX-5 - Mitsubishi Outlander mới khác ra sao Znews",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi",
+        "Mazda"
+      ],
+      "categories": []
     },
     {
       "id": "google_news_de23911fc2",
@@ -2812,24 +2826,6 @@
       "categories": []
     },
     {
-      "id": "google_news_e424e23a52",
-      "source": "Baolangson.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Tin xe 3/7: Mitsubishi Attrage nâng cấp ADAS, Siêu SUV Lamborghini 810 PS ra mắt",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdi1oLWZ1TFlHTlIyNllJSW00RTg3VkltZDNDQjZORUNSY1BESXJaaDVuMlA0TDdZam5sTWRqdkhMNFlBdkJtNzlVdmlkY2RjTkpzaElYcEdzaUFPMGVUNTFYM0lManlLSFJtT2xPa2RNYm1ESkduN09fRUdBa2YyRVFSS1J6T0MwZnlhU21qeFI0YmF3ZXBqWHp1bURtTkNrbEJxV3RLZzNVM3h4bUdhSXAxUQ?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 19:47:21 GMT",
-      "summary": "Tin xe 3/7: Mitsubishi Attrage nâng cấp ADAS, Siêu SUV Lamborghini 810 PS ra mắt Baolangson.vn",
-      "thumbnail": "",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Launch"
-      ]
-    },
-    {
       "id": "google_news_b84c6b65ac",
       "source": "Vietnam.vn",
       "sourceCategory": "googlenews",
@@ -2896,25 +2892,6 @@
       "categories": []
     },
     {
-      "id": "vnexpress_a9352f1550",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Những ôtô gầm cao giành giải Ôtô của năm 2026",
-      "url": "https://vnexpress.net/nhung-oto-gam-cao-gianh-giai-oto-cua-nam-2026-5154316.html",
-      "publishedAt": "Fri, 11 Dec 2026 22:35:54 +0700",
-      "summary": "Mẫu xe Jaecoo J5 đạt điểm cao nhất nhóm Crossover cỡ B, Hyundai Tucson dẫn đầu Crossover cỡ C, Ford Everest đứng đầu nhóm SUV/Crossover cỡ D.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/TraogiaiGamCao-1796973248-4400-1796973505.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=K70rqm3h_u56Nu6_MVZGlQ",
-      "vehicleType": "four_wheel",
-      "makers": [
-        "Hyundai",
-        "Ford"
-      ],
-      "categories": [
-        "EV"
-      ]
-    },
-    {
       "id": "thanh_nien_008a7d8400",
       "source": "Thanh Nien",
       "sourceCategory": "general",
@@ -2979,24 +2956,6 @@
         "VinFast"
       ],
       "categories": []
-    },
-    {
-      "id": "google_news_0e6d8bfde3",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Ra mắt Mitsubishi Outlander hoàn toàn mới tuyệt tác từ Nhật Bản, nâng tầm vị thế",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVlXdjhFS0hseXgtSUpxaU1jYm9LN0RkR3A4MHpDRlhSZG8ySTcwRUJuRFo2NHlXVnJMOXFKSVlleUp6TEFDcnJaV3FtamFUa2ptV04zU1ptSDMwbERpVXFtS2tlbEgtMkNCZUJUaGVPaVdWTHJaUHY4TzdoeWVtalNxOTJ4NzdzeEtwR1dsanVkODNMRTJJTXlZTGlhcUU0OUdFU3RQbVVnSFhxbV9Wcl9RTnVOY2xMQTNWWFdwMmQ?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 11:29:38 GMT",
-      "summary": "Ra mắt Mitsubishi Outlander hoàn toàn mới tuyệt tác từ Nhật Bản, nâng tầm vị thế BÁO SÀI GÒN GIẢI PHÓNG",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": [
-        "Launch"
-      ]
     },
     {
       "id": "vietnamnet_9908a192d1",
@@ -3098,13 +3057,13 @@
     },
     {
       "id": "google_news_65e6669f91",
-      "source": "Tuổi Trẻ",
+      "source": "Báo Tuổi Trẻ",
       "sourceCategory": "googlenews",
       "sourceTag": "RSS",
       "title": "Mitsubishi Outlander đời mới ra mắt Việt Nam, nhập Nhật, máy hybrid",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWh0WkdUck45VUdKRFp0bHJSdnlEdk92QUhEY1RyYXdNd0pQLThtMmw0Nmd2RFJEOU9VQjdFWGRaOHcwdC1oTGFKSDVrc0VZQlJ1d2ltVllHMHJoM0w0NllMQkc1NExnTWVPNGdJRXpMazVENkRSTS1wbzg5Ym9ycjVBRUN2WTNxT2ZHc2dpT05INWl2ZU1CU0NBSFMwbFM0aWFCM0lLYTdMdW8?oc=5",
       "publishedAt": "Fri, 11 Dec 2026 09:00:00 GMT",
-      "summary": "Mitsubishi Outlander đời mới ra mắt Việt Nam, nhập Nhật, máy hybrid Tuổi Trẻ",
+      "summary": "Mitsubishi Outlander đời mới ra mắt Việt Nam, nhập Nhật, máy hybrid Báo Tuổi Trẻ",
       "thumbnail": "",
       "vehicleType": "unknown",
       "makers": [
@@ -3180,6 +3139,24 @@
         "Mitsubishi"
       ],
       "categories": []
+    },
+    {
+      "id": "google_news_fc80cc6f75",
+      "source": "CafeAuto.Vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Mitsubishi Outlander 2026 giá từ 1,106 tỷ: hybrid nhẹ, nhập Nhật",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFJTQzhqd2JxZlA4UjRKakxsblpSVndPVFNnMV93Z2FIUFRwSVhGN2dtRUpWd1pmME01cmpsdURjODJ3eXh0NlU0Zlc5N0JXckJVd3BUUktPTFpQOXVaYTJBSWM0MllrdTE3SkZvNWZ3UWtqYTA4SE1EaTE4MUhkcHRaNnVpMVY3c1ZsVXJSV3Uzdw?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "Mitsubishi Outlander 2026 giá từ 1,106 tỷ: hybrid nhẹ, nhập Nhật CafeAuto.Vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [
+        "Mitsubishi"
+      ],
+      "categories": [
+        "HEV"
+      ]
     },
     {
       "id": "google_news_c951de2e31",
@@ -3641,22 +3618,6 @@
       "categories": []
     },
     {
-      "id": "google_news_6eea4438bb",
-      "source": "Tinxe.vn",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Outlander chính thức quay trở lại Việt Nam, nhập Nhật, giá khởi điểm hơn 1,1 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeUdCWWZmNFprQWJ3d0MxSmNRYXNpYkxsU0lPM3FfNFZtSElVU002b1VzX251dmlYcVBWT0Z4SnlZNTlVeHJjeHZqWVFMY05Fdm11ZWFpX0VDM0NjdTE5a2tvNzZjaUNycFNSVGI4cnVMRVdNSERHNTd4aDBFQWhDU29HeUtGVHpiYzhlYWl2Qm9lSk4tOUR6VDRxc3hPbHJIZHFBQTk1M21iY01wb2NfcjlTYkR3TGVHRUtXSkNrRVNhdEpuSUFOYWJDMmQyWG5JV3c?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 04:01:00 GMT",
-      "summary": "Mitsubishi Outlander chính thức quay trở lại Việt Nam, nhập Nhật, giá khởi điểm hơn 1,1 tỷ đồng Tinxe.vn",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "vnexpress_fc0aa397b4",
       "source": "VnExpress",
       "sourceCategory": "general",
@@ -3708,6 +3669,20 @@
       "categories": [
         "Launch"
       ]
+    },
+    {
+      "id": "google_news_2550253e46",
+      "source": "Vietnam.vn",
+      "sourceCategory": "googlenews",
+      "sourceTag": "RSS",
+      "title": "Masan Consumer welcomes Japanese shareholder.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVkd2Umt3aC15dnFHYXo1SnZpVkNyTWhvWHNYNDZCVHdZdzBwM0pLQjhvb1NXTldYNTlXSjItUGE4QjdsMGpUNmpXSmxYR1g5bkVGQmpLMlpjWGNNclVoclBtb2VkMXp5?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 03:43:58 GMT",
+      "summary": "Masan Consumer welcomes Japanese shareholder. Vietnam.vn",
+      "thumbnail": "",
+      "vehicleType": "unknown",
+      "makers": [],
+      "categories": []
     },
     {
       "id": "google_news_b6121cb80f",
@@ -3856,20 +3831,6 @@
       "makers": [
         "Mitsubishi"
       ],
-      "categories": []
-    },
-    {
-      "id": "vnexpress_dba62713c8",
-      "source": "VnExpress",
-      "sourceCategory": "general",
-      "sourceTag": "RSS",
-      "title": "Bugatti Tourbillon độc bản - siêu xe người siêu giàu cũng không thể mua",
-      "url": "https://vnexpress.net/bugatti-tourbillon-doc-ban-sieu-xe-nguoi-sieu-giau-cung-khong-the-mua-5154638.html",
-      "publishedAt": "Fri, 11 Dec 2026 05:00:00 +0700",
-      "summary": "Phiên bản thử nghiệm cuối cùng của Bugatti Tourbillon có màu đồng chuyển sắc cùng gói trang bị hiệu suất cao, nhưng không dành để bán.",
-      "thumbnail": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/BugattiTourbillon1-1796888061-9611-1796889028.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2_OSgthZVbVWAkGlSbwxUg",
-      "vehicleType": "unknown",
-      "makers": [],
       "categories": []
     },
     {
@@ -4672,18 +4633,19 @@
       "categories": []
     },
     {
-      "id": "google_news_c715911729",
-      "source": "Báo Dân trí",
+      "id": "google_news_7db8de753b",
+      "source": "Vietnam.vn",
       "sourceCategory": "googlenews",
       "sourceTag": "RSS",
-      "title": "Mitsubishi trang bị màn hình lớn hơn cho Pajero Sport mới",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXkwUERQdTY3MU5TZmppY0dPZl9EcHhqTmUzMUpJNC1VOEhZYU9NODl5ZEZHVDkyUEs0OUxnOXpuLUtSVTE2X1pHdXlWWWRVV0lrdTltS2FXakRfSmlyd3lsWk1DWFJydV9lcUFCM0owcmJtWVR6RWxxNUV4R2lsSnNNd2lHX3dKREczRzY5T1MzUzZjYlBlc0Rjdk8zNjRGSEtYQU8zdEN1R2tWYy1LT3Z1TQ?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 08:00:00 GMT",
-      "summary": "Mitsubishi trang bị màn hình lớn hơn cho Pajero Sport mới Báo Dân trí",
+      "title": "To compete with the Mitsubishi Xpander, Toyota launches a small SUV priced at only 447 million VND with upgraded design and 103 horsepower.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd0NaWjNhcDVSOGFRZTg2YldXcUl1a2UwYWd5OVl4T1VZTy1DQUpuaDEzdERuMGJ0TUh0Zlh1aFJzVVg1d0lkaVFxcmE4RWdlcThvUXhKMFVMRUEtb1J6WHpOV3FFWk1NZ3F4Yjd0VFA3MExhbk92dDU2YkVhaVU1RXlNZEV3V2lQZHU2Sk13QTREQ0ZZclhndk94Rl9DczRqYzVZSUluSU5JZXFUN1B4OGRkOUxLd0hvT0FieFFjTGhmazN3aWl5eDN5UW9aRmRXRk1sV1BmdG5HZw?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "To compete with the Mitsubishi Xpander, Toyota launches a small SUV priced at only 447 million VND with upgraded design and 103 horsepower. Vietnam.vn",
       "thumbnail": "",
-      "vehicleType": "unknown",
+      "vehicleType": "four_wheel",
       "makers": [
-        "Mitsubishi"
+        "Mitsubishi",
+        "Toyota"
       ],
       "categories": []
     },
@@ -5303,22 +5265,6 @@
       "categories": []
     },
     {
-      "id": "google_news_96a6d7f3f7",
-      "source": "Mitsubishi Power",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "Mitsubishi Power Signs Contract to Supply Two M701JAC Gas Turbines to O Mon 4 Power Plant",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zblpzWXI1dTFzT0pIdXZWM29OTE1TWHVBZGszeDhjRW9PT3huTlVyZThwdlhxWVZoYTlIazFZa1dZcWJaNkJFU3EyLUwycUp3Y25RVzFwN2ZvbW81OGNkMml4S2Q?oc=5",
-      "publishedAt": "Mon, 08 Sep 2025 07:00:00 GMT",
-      "summary": "Mitsubishi Power Signs Contract to Supply Two M701JAC Gas Turbines to O Mon 4 Power Plant Mitsubishi Power",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
-    },
-    {
       "id": "autopro_779f5aada4",
       "source": "AutoPro",
       "sourceCategory": "specialty",
@@ -5395,22 +5341,6 @@
       "categories": [
         "EV"
       ]
-    },
-    {
-      "id": "google_news_9403ea5c50",
-      "source": "三菱自動車",
-      "sourceCategory": "googlenews",
-      "sourceTag": "RSS",
-      "title": "All-New Triton Wins Golden Award at VMARK Vietnam Design Awards 2024",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlpBMmpMb2N0TV9Vam5IM1pPVzNFZXVUbW5YaVZQS0FQYVlyRURxdEhSLVU1d2hwc0RDTzlkd0xHTk1IZXlKN2xFSm5KVXV3bENybG1jWWFXdUJJWGZ2Zk9jeENZNmRVbDVITVVsSTBnYmNtOE8tSmtua3JTd2N0Y1pXeVU?oc=5",
-      "publishedAt": "Thu, 31 Oct 2024 07:00:00 GMT",
-      "summary": "All-New Triton Wins Golden Award at VMARK Vietnam Design Awards 2024 三菱自動車",
-      "thumbnail": "",
-      "vehicleType": "unknown",
-      "makers": [
-        "Mitsubishi"
-      ],
-      "categories": []
     },
     {
       "id": "google_news_dc8cf71dd4",
